@@ -182,6 +182,7 @@
 | [Fellou](https://fellou.ai) | Transparent. Visual workflow editing. Agentic memory. | Beta |
 | [Genspark](https://genspark.ai) | 169+ on-device models. No internet required. | Free / Paid |
 | [Grok Computer](https://x.ai) | ⭐ **Upcoming** xAI desktop agent. Mouse control, app automation. | TBA |
+| [Off Grid AI browser extension](https://getoffgridai.co) | Chrome and Firefox extension. Runs browser tasks, summarizes and chats with pages using local models in Off Grid AI Desktop. Closed source. | Free extension, needs Desktop Pro (one-time) |
 
 ### Developer Infrastructure
 
@@ -424,6 +425,7 @@
 | [KinBot](https://github.com/MarlBurroW/kinbot) | Self-hosted AI agent platform. Persistent memory (hybrid search + LLM re-ranking), 23+ providers (including Ollama), plugin store, mini-apps SDK, cron scheduling, 6 messaging channels. SQLite, runs on a Pi. |
 | [Anything LLM](https://github.com/Mintplex-Labs/anything-llm) | All-in-one AI app. RAG, agents. Desktop + Docker. |
 | [DB-GPT](https://github.com/eosphoros-ai/DB-GPT) | Data interaction with local LLM. 100% private. |
+| [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) | Private on-device AI assistant for macOS, Windows and Linux. Local chat, image and video generation, file search, MCP tools, OpenAI-compatible local API. AGPL-3.0, optional one-time Pro. |
 
 ---
 
