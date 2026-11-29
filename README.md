@@ -489,6 +489,7 @@
 
 | Benchmark | Description |
 |-----------|-------------|
+| [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) | Maintainer-published evaluation of model-generated whiteboard explanations and drawing instructions, with recorded replays. |
 | [SWE-bench](https://github.com/princeton-nlp/SWE-bench) | Industry standard for coding agents. Top: 80.9% (Claude Opus 4.6). |
 | [AgentBench](https://github.com/THUDM/AgentBench) | 8-environment LLM agent benchmark. |
 | [Terminal-Bench](https://terminalbench.com) | Terminal agent performance. GPT-5.4 leads at 77.3%. |
