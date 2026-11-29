@@ -368,6 +368,7 @@
 | Agent | Description | Pricing |
 |-------|-------------|---------|
 | [AI for Database](https://aifordatabase.com) | Connect to any database and interact with it in plain English. No SQL needed — get instant insights, build self-refreshing dashboards, and trigger automated workflows based on database changes. | Free / Paid |
+| [Dealport](https://www.dealport.com) | US private-company and commercial-property intelligence layer for AI agents: 28M+ companies, 3.52M properties, 13M state filings, and 47 MCP tools via Streamable HTTP or CLI. | $0.00 preview / $5.00 free balance + pay-as-you-go |
 | [Julius AI](https://julius.ai) | Upload CSV/Excel, ask in natural language. | Free / Paid |
 | [Hex AI](https://hex.tech) | Collaborative data platform. AI analysis. | Free / Paid |
 | [PandasAI](https://github.com/Sinaptik-AI/pandas-ai) | Chat with your data. NL to Pandas/SQL. | Free (OSS) |
