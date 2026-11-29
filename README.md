@@ -99,6 +99,7 @@
 | [CodeRabbit](https://coderabbit.ai/) | AI PR reviewer. Inline suggestions, security. | Free OSS / $15/mo |
 | [Snyk Code](https://snyk.io/) | AI security scanner. Real-time vuln detection. | Free / Enterprise |
 | [PR-Agent](https://github.com/Codium-ai/pr-agent) | OSS AI PR reviewer. Auto-describe, review, improve. | Free (OSS) |
+| [Destiny Verify](https://github.com/karany97/destiny) | Zero-dependency 42-tool MIT local security CLI, `.cursor/rules`, pre-commit hooks, and MCP server auditing CI workflows, MCP configs, SBOMs, and Unicode safety offline. | Free (MIT OSS) |
 
 ### App Builders (Prompt-to-App)
 
