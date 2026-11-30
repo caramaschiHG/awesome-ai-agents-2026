@@ -110,6 +110,7 @@
 | [Replit Agent](https://replit.com) | Full-stack from prompt. Auto-deploys. | Free / $25/mo |
 | [PlayCode Agent](https://playcode.io) | Browser-based. English to websites. | $9.99/mo |
 | [Dyad](https://github.com/dyad-sh/dyad) | OSS. Local-first. No-code app builder. | Free (OSS) |
+| [VULK AI](https://vulk.dev) | Prompt to web apps with a database and sign-in, or to Flutter and React Native/Expo phone apps. | [Paid](https://vulk.dev/pricing) |
 
 ---
 
