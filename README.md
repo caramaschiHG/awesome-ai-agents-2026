@@ -524,6 +524,7 @@
 | [Rebuff](https://github.com/protectai/rebuff) | Prompt injection detection. |
 | [Lakera Guard](https://lakera.ai) | Real-time protection. Prompt injection, data leakage, toxicity. |
 | [OWASP Top 10 for Agentic Apps](https://owasp.org) | ⭐ **2026 Framework** Goal hijacking, tool misuse, cascading failure mitigations. |
+| [lockout](https://github.com/lockoutgate/lockout) | Stock-token account on Robinhood Chain for an AI agent that trades: the owner seals ten rules in the contract that only tighten until the unlock time, and the `lockout-mcp` server gives the agent seven MCP tools inside them. MIT. |
 
 ---
 
