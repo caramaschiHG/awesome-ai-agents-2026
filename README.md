@@ -461,6 +461,7 @@
 | Tool | Description |
 |------|-------------|
 | [Agentify](https://github.com/koriyoshi2041/agentify) | CLI to transform OpenAPI specs into 9 agent formats (MCP, AGENTS.md, Claude tools, etc.). `npx agentify-cli`. |
+| [ViralForge](https://github.com/fendouai/ViralForge) | Local short-video structure analysis and editable VFML project exports through CLI and MCP. |
 
 ---
 
