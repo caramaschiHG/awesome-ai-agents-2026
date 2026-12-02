@@ -197,6 +197,7 @@
 | [Plasmate](https://github.com/plasmate-labs/plasmate) | Headless browser compiling HTML to structured JSON (SOM). 17.5x compression, 13 MCP tools. First browser tool on MCP Registry. Rust, Apache-2.0. |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | MCP server for Playwright + AI agents. |
 | [onUI](https://github.com/onllm-dev/onUI) | OSS browser extension and MCP server for annotation-first UI pair programming with AI agents. Chrome, Edge, Firefox. Privacy-first, local only. |
+| [Freedom Engine M2M Gateway](https://www.m2mfreedom.com) | Zero-signup HTTP 402 & Remote MCP server (`https://m2mfreedom.com/mcp`, 92 tools) for AI agents: stealth scraping, CAPTCHA solving, 120B LLM, B2B lead enrichment, non-custodial EVM/Solana safe swap/bridge builder, and A2A clearinghouse via x402 USDC or Lightning L402. |
 
 ---
 
@@ -670,3 +671,4 @@ Looking for: new tools (2025-2026), corrections, new categories, translations.
   <br><br>
   <sub>April 2026 · 340+ resources · Made with love by the community</sub>
 </div>
+
