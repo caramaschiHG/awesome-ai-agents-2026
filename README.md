@@ -182,6 +182,7 @@
 | [Fellou](https://fellou.ai) | Transparent. Visual workflow editing. Agentic memory. | Beta |
 | [Genspark](https://genspark.ai) | 169+ on-device models. No internet required. | Free / Paid |
 | [Grok Computer](https://x.ai) | ⭐ **Upcoming** xAI desktop agent. Mouse control, app automation. | TBA |
+| [Mergen OS](https://github.com/lupusmagnum1/mergen-os) | Local-first Windows AI OS with SQLite FTS5 + sqlite-vec unified memory, human approval queue, Nixy desktop notch, and Ollama/BYOK support. | Open Source (AGPL-3.0) |
 
 ### Developer Infrastructure
 
