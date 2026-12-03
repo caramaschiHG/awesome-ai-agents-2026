@@ -460,6 +460,7 @@
 
 | Tool | Description |
 |------|-------------|
+| [Agent Nexus](https://github.com/Strategiumfinancepartner/AgentNexus) | Live capability discovery, tool schema verification, and availability monitoring registry for MCP servers and agent-accessible APIs. |
 | [Agentify](https://github.com/koriyoshi2041/agentify) | CLI to transform OpenAPI specs into 9 agent formats (MCP, AGENTS.md, Claude tools, etc.). `npx agentify-cli`. |
 
 ---
