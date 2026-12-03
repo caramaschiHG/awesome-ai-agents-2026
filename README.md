@@ -461,6 +461,7 @@
 | Tool | Description |
 |------|-------------|
 | [Agentify](https://github.com/koriyoshi2041/agentify) | CLI to transform OpenAPI specs into 9 agent formats (MCP, AGENTS.md, Claude tools, etc.). `npx agentify-cli`. |
+| [SEC XBRL GAAP Financials MCP](https://github.com/theluckystrike/sec-xbrl-gaap-financials-mcp) | Open-source MCP server for querying official SEC EDGAR XBRL GAAP financial statements, revenue histories, and company facts with zero API keys and a live endpoint at https://sec-xbrl-gaap-financials-mcp.lipmichal.workers.dev/mcp. |
 
 ---
 
