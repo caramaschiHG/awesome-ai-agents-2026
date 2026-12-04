@@ -604,6 +604,10 @@
 
 ---
 
+## 🗂 Agent Directories & Discovery
+
+- [Agents Launchpad](https://launchpad.smartbizcalc.com) — Community-ranked directory of indie AI agents, Claude Code skills, and MCP servers. 100+ tools, free to list, weekly new arrivals.
+
 ## 📰 Newsletters and Communities
 
 | Resource | Description |
