@@ -182,6 +182,7 @@
 | [Fellou](https://fellou.ai) | Transparent. Visual workflow editing. Agentic memory. | Beta |
 | [Genspark](https://genspark.ai) | 169+ on-device models. No internet required. | Free / Paid |
 | [Grok Computer](https://x.ai) | ⭐ **Upcoming** xAI desktop agent. Mouse control, app automation. | TBA |
+| [AI Job Copilot by Tivrin](https://tivrin.com/extension) | Browser copilot for 1-click job application autofill, tailored resumes, and application tracking across Workday, Greenhouse, and company career portals, backed by a public MCP server (`tivrin.com/mcp/public`). | Freemium |
 
 ### Developer Infrastructure
 
