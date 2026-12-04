@@ -261,6 +261,7 @@
 | [Wan 2.1](https://github.com/Wan-Video/Wan2.1) | Best free OSS video gen. Self-hostable. No limits. | Free (OSS) |
 | [HunyuanVideo](https://github.com/Tencent/HunyuanVideo) | Tencent OSS. Consumer GPU. Multi-style. | Free (OSS) |
 | [LTX Video](https://github.com/Lightricks/LTX-Video) | OSS. Licensed data. Clear commercial terms. | Free (OSS) |
+| [LuluLab-Skills](https://github.com/LuluLab-AI/LuluLab-Skills) | Open-source Agent Skills for LuluLab ecommerce video recreate (storyboard/motion/element replace), translate, enhance. | Free (OSS) / API |
 
 ### Music and Audio
 
