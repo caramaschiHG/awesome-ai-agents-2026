@@ -604,6 +604,10 @@
 
 ---
 
+## 🗂 Agent Directories & Discovery
+
+- [Agents Launchpad](https://launchpad.smartbizcalc.com) — Community-ranked directory of indie AI agents, Claude Code skills, and MCP servers. 100+ tools, free to list, weekly new arrivals.
+
 ## 📰 Newsletters and Communities
 
 | Resource | Description |
@@ -617,6 +621,7 @@
 | [r/LangChain](https://reddit.com/r/LangChain) | Agent developer community |
 | [r/ClaudeAI](https://reddit.com/r/ClaudeAI) | Claude community |
 | [r/LocalLLaMA](https://reddit.com/r/LocalLLaMA) | Self-hosted LLM community |
+| [Agents Launchpad](https://launchpad.smartbizcalc.com) | Curated directory of indie AI agents — community-ranked, updated weekly |
 
 ---
 
