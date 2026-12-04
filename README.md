@@ -294,6 +294,7 @@
 | [Activepieces](https://github.com/activepieces/activepieces) | OSS Zapier alternative with AI. | Free (OSS) |
 | [Temporal](https://github.com/temporalio/temporal) | Durable execution for long-running agent workflows. | Free / Cloud |
 | [Mission Control](https://github.com/MeisnerDan/mission-control) | Cockpit for the agentic era — manage AI agent swarms with autonomous daemon, Field Ops for real-world execution, and approval workflows. | Free (OSS) |
+| [Portal Messenger](https://messenger.portal.ai) | Personal agent that answers your Telegram, WhatsApp, Messenger and Instagram chats from your own account in your voice; stops and asks you on money, times and promises. | Free (beta) |
 
 ### No-Code Agent Builders
 
