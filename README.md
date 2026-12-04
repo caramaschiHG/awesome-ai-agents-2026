@@ -299,6 +299,7 @@
 
 | Agent | Description | Pricing |
 |-------|-------------|---------|
+| [Auteryn](https://auteryn.ai) | AI agent platform where Internal Agents run on their own cloud computer (terminal, Chromium browser, persistent files) and Customer-facing Agents answer across Channels and voice calls. | Free / $29+/mo |
 | [Dify](https://github.com/langgenius/dify) | OSS LLMOps. Visual agent builder. RAG. 130k+ stars. | Free / Cloud |
 | [Flowise](https://github.com/FlowiseAI/Flowise) | OSS drag-and-drop LLM agent builder. | Free (OSS) |
 | [Langflow](https://github.com/langflow-ai/langflow) | Visual multi-agent and RAG builder. | Free / Cloud |
