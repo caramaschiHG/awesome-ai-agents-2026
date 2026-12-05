@@ -209,6 +209,7 @@
 | [ElevenLabs](https://elevenlabs.io) | Industry benchmark. Conv AI 2.0. RAG, multimodal, batch calling. 75ms. HIPAA. $11B. | Free / $5+/mo |
 | [Vapi](https://vapi.ai) | Developer-first. Low-latency, model-agnostic. | Usage-based |
 | [Bland AI](https://bland.ai) | Outbound call automation. CRM integration. SOC2/HIPAA. | Usage-based |
+| [Chert](https://chert.dev/facetime) | Routes inbound and outbound FaceTime calls to a voice or video agent in a LiveKit room. | 24-hour trial / shared $25/mo / dedicated $250/line/mo |
 | [Voiceflow](https://voiceflow.com) | No-code voice and chat builder. Drag-and-drop. | Free / $50+/mo |
 | [Synthflow](https://synthflow.ai) | No-code voice agents for SMBs. Templates. | From $29/mo |
 | [PolyAI](https://poly.ai) | Enterprise. Natural multi-turn. Hospitality/retail. | Enterprise |
