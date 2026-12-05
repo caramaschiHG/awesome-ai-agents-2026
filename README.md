@@ -461,6 +461,9 @@
 | Tool | Description |
 |------|-------------|
 | [Agentify](https://github.com/koriyoshi2041/agentify) | CLI to transform OpenAPI specs into 9 agent formats (MCP, AGENTS.md, Claude tools, etc.). `npx agentify-cli`. |
+| [Fudaut BMEcat OCI MCP](https://github.com/iisakovbusiness-wq/fudaut-bmecat-oci-mcp) | MIT local stdio MCP server for validating BMEcat 1.2/2005 wholesale catalogs, converting ERP formats, and checking SAP OCI PunchOut carts. |
+| [Fudaut DATEV EXTF MCP](https://github.com/iisakovbusiness-wq/fudaut-datev-extf-mcp) | MIT local stdio MCP server for reading, deterministically validating (125 columns, 31 header fields), balancing, and writing German DATEV EXTF accounting batches. |
+| [Fudaut E-Rechnung BMF MCP](https://github.com/iisakovbusiness-wq/fudaut-erechnung-bmf-mcp) | MIT local stdio MCP server for deterministically validating German EN 16931 e-invoices (XRechnung 3.0, ZUGFeRD 2.3) and parsing GAEB XML construction tenders. |
 
 ---
 
