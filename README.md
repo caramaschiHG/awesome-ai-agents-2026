@@ -476,6 +476,7 @@
 
 | Tool | Description |
 |------|-------------|
+| [AI Agent Verification API](https://agent-credit-bureau-v3.onrender.com/?src=github-awesome-agents) | Hosted REST API returning signed evidence counts and decision reasons for versioned agent order-total checks. Starter: $9/month for 100 lookups. |
 | [Langfuse](https://github.com/langfuse/langfuse) | OSS LLM observability. Traces, evals, prompts. |
 | [LangSmith](https://smith.langchain.com) | LangChain platform. Tracing, testing, evaluation. |
 | [model-watchdog](https://github.com/feralghost/model-watchdog) | Auto-rollback for AI agent config changes. Monitors health endpoint, reverts config + restarts service on failures. Zero deps. |
