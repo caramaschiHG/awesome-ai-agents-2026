@@ -288,6 +288,7 @@
 
 | Agent | Description | Pricing |
 |-------|-------------|---------|
+| [AI Stack Recipes](https://aistackrecipes.com) | Free, citation-first directory of sourced AI agent workflows, stack recipes, tool comparisons, and open/closed model specs. | Free |
 | [n8n](https://github.com/n8n-io/n8n) | OSS workflow automation with AI agent nodes. Visual + code. | Free / Cloud |
 | [Zapier AI](https://zapier.com/ai) | 7000+ apps. Natural language workflows. | From $19.99/mo |
 | [Make](https://make.com) | Visual workflow platform. AI capabilities. | Free / Paid |
