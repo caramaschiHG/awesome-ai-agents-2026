@@ -110,6 +110,7 @@
 | [Replit Agent](https://replit.com) | Full-stack from prompt. Auto-deploys. | Free / $25/mo |
 | [PlayCode Agent](https://playcode.io) | Browser-based. English to websites. | $9.99/mo |
 | [Dyad](https://github.com/dyad-sh/dyad) | OSS. Local-first. No-code app builder. | Free (OSS) |
+| [Ninja Builder](https://ninjabuilder.app) | Desktop app (Mac, Windows, Linux) that runs your own Claude, ChatGPT/Codex, Gemini, Copilot or local model as planning, building and checking agents, with a clickable live preview, checkpoints and a built-in Git client. | 14-day free trial / $4.99/mo |
 
 ---
 
