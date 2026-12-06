@@ -191,7 +191,7 @@
 | [Skyvern](https://github.com/Skyvern-AI/skyvern) | Vision-driven. GPT-4V navigation without coded selectors. |
 | [Agent S2 (Simular)](https://github.com/simular-ai/Agent-S) | OSS GUI automation framework. |
 | [MultiOn](https://multion.ai) | Reliable web automation API. CAPTCHA handling. |
-| [Nexus A2A-402](https://github.com/xity4uu-a11y/nexus-enterprise-suite) | Self-hosted Headless Chrome CDP AI browser (Set-of-Mark overlays, AXTree, 0-token replay, zkTLS receipts) with Google A2A HITL checkpoints, zero-dependency MCP server, and HTTP 402 USDC clearing. MIT. |
+| [Nexus Protocol](https://github.com/xity4uu-a11y/nexus-protocol) | Open-core AI agent infrastructure: zero-dependency TypeScript & Python HTTP 402 / x402 micro-clearing SDKs, Ed25519 agent identities (DID), AegisGate spend guardrails (`max_cost_usd`), and interactive WebCrypto sandbox. MIT. |
 | [Browserbase](https://browserbase.com) | Cloud browser infra for agents. Headless at scale. |
 | [Airtop](https://airtop.ai) | Enterprise browser automation. AI integration. |
 | [Amazon Nova Act](https://aws.amazon.com/ai/nova/) | AWS browser automation. Enterprise reliability. |
