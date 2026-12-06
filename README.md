@@ -217,6 +217,7 @@
 | [Synthesia](https://synthesia.io) | AI video avatars. 120+ languages. Enterprise. | From $22/mo |
 | [Deepgram](https://deepgram.com) | STT and TTS APIs. Sub-300ms latency. | Usage-based |
 | [AssemblyAI](https://assemblyai.com) | STT with diarization, sentiment, summarization. | Usage-based |
+| [OnCrew](https://oncrew.ai) | Vertical 24/7 AI phone receptionist & emergency triage for home-service contractors (HVAC, plumbing, electrical, roofing). Bilingual EN/ES, live transfer, FSM sync. | From $49/mo |
 
 ### Open-Source Voice
 
