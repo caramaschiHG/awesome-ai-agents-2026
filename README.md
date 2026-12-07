@@ -147,6 +147,7 @@
 | [MagiC](https://github.com/kienbui1995/magic) | Go/Py | Kubernetes for AI agents. Manages any agent from any framework. Routing, cost control, DAG workflows, circuit breaker. |
 | [DeerFlow](https://github.com/bytedance/deer-flow) | Py | ByteDance. No.1 GitHub Trending Feb 2026. 25k+ stars. |
 | [AXME](https://github.com/AxmeAI/axme) | Py/TS/Go/Java/.NET | Durable coordination. Crash recovery, human approval gates, kill switch. Open protocol (AXP). |
+| [Alook](https://github.com/alookai/alook) | TS | Local-first multi-agent collaboration workspace for humans and coding agents (Claude Code, Codex, Gemini CLI) in channels and threads. Apache-2.0 ([alook.ai](https://alook.ai)). |
 
 ### Lightweight / Minimalist
 
