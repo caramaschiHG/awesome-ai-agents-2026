@@ -217,6 +217,7 @@
 | [Synthesia](https://synthesia.io) | AI video avatars. 120+ languages. Enterprise. | From $22/mo |
 | [Deepgram](https://deepgram.com) | STT and TTS APIs. Sub-300ms latency. | Usage-based |
 | [AssemblyAI](https://assemblyai.com) | STT with diarization, sentiment, summarization. | Usage-based |
+| [Callbook](https://getcallbook.com) | AI receptionist for home-service businesses. Answers calls in English or Spanish, books jobs into the schedule. | Voice from $149/mo |
 
 ### Open-Source Voice
 
