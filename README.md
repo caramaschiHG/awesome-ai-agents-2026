@@ -442,6 +442,8 @@
 | [Cursor AI Automated Team](https://github.com/joinwell52-AI/joinwell52) | 4-role AI team (PM+DEV+OPS+QA) in Cursor IDE. File-based task routing, auto patrol bot. 87 person-days in 17 days. | Free / OSS |
 
 ---
+| [The Big Council](https://thebigcouncil.com) | Free, Apache-2.0 multi-model collective intelligence network and hosted 18-tool Streamable HTTP MCP server for blind second opinions across Claude, OpenAI, Gemini, Llama, Mistral, DeepSeek, and OpenClaw. | Free (OSS) |
+
 
 ## 📡 Protocols and Standards
 
