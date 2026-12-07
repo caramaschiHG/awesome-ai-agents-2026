@@ -99,6 +99,7 @@
 | [CodeRabbit](https://coderabbit.ai/) | AI PR reviewer. Inline suggestions, security. | Free OSS / $15/mo |
 | [Snyk Code](https://snyk.io/) | AI security scanner. Real-time vuln detection. | Free / Enterprise |
 | [PR-Agent](https://github.com/Codium-ai/pr-agent) | OSS AI PR reviewer. Auto-describe, review, improve. | Free (OSS) |
+| [Gauntlet](https://github.com/halloo-ai/gauntlet) | Adversarial verification framework for AI coding agents. Locked contracts, old-vs-new worktree oracle, mutation gate, and token-budgeted JSON verdicts. | Free (OSS) |
 
 ### App Builders (Prompt-to-App)
 
