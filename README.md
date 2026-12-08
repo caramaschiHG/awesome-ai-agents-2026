@@ -461,6 +461,7 @@
 | Tool | Description |
 |------|-------------|
 | [Agentify](https://github.com/koriyoshi2041/agentify) | CLI to transform OpenAPI specs into 9 agent formats (MCP, AGENTS.md, Claude tools, etc.). `npx agentify-cli`. |
+| [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | MIT-licensed MCP servers & Ed25519 REST API giving AI agents prepaid virtual Visa/Mastercard cards, travel eSIMs (150+ countries), and ~20,000 gift cards funded in USDT. |
 
 ---
 
