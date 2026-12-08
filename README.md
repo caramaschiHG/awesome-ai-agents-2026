@@ -279,6 +279,7 @@
 | [Meshy](https://meshy.ai) | Text/image to 3D. Game assets, products. | Free / Paid |
 | [Tripo AI](https://tripo3d.ai) | Fast 3D from text/images. Multi-format export. | Free / Paid |
 | [Vizcom](https://vizcom.ai) | Real-time AI rendering for industrial designers. | From $20/mo |
+| [Mint](https://mint.gg) | Text/image to 3D GLB models, 58-tool remote MCP server (`mcp.mint.gg/mcp`), REST API, and ~5,470 free CC0 3D assets. | Free CC0 / Credits |
 
 ---
 
