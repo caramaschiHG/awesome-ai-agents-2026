@@ -99,6 +99,7 @@
 | [CodeRabbit](https://coderabbit.ai/) | AI PR reviewer. Inline suggestions, security. | Free OSS / $15/mo |
 | [Snyk Code](https://snyk.io/) | AI security scanner. Real-time vuln detection. | Free / Enterprise |
 | [PR-Agent](https://github.com/Codium-ai/pr-agent) | OSS AI PR reviewer. Auto-describe, review, improve. | Free (OSS) |
+| [ProdSeal](https://github.com/0xheycat/prodseal) | Zero-dependency preflight scanner (66 rules, secret redaction, SARIF 2.1.0), deterministic 5-pillar readiness scorer, CDP DOM probe, and portable agent skill across 12+ coding agents. | Free (MIT) |
 
 ### App Builders (Prompt-to-App)
 
