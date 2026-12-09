@@ -99,6 +99,7 @@
 | [CodeRabbit](https://coderabbit.ai/) | AI PR reviewer. Inline suggestions, security. | Free OSS / $15/mo |
 | [Snyk Code](https://snyk.io/) | AI security scanner. Real-time vuln detection. | Free / Enterprise |
 | [PR-Agent](https://github.com/Codium-ai/pr-agent) | OSS AI PR reviewer. Auto-describe, review, improve. | Free (OSS) |
+| [OLEG x402 Tools](https://x402.fored.id/) | 144 pay-per-call Base USDC security, GitHub PR/CVE, DNS/TLS & Web3 audit APIs + Streamable HTTP MCP (283 tools). | Free samples / $0.01-$0.10 USDC |
 
 ### App Builders (Prompt-to-App)
 
