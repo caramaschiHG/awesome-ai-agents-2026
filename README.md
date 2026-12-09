@@ -95,6 +95,7 @@
 
 | Agent | Description | Pricing |
 |-------|-------------|---------|
+| [OLEG x402 Security & Audit APIs](https://x402.fored.id) | 196 deterministic MCP & x402 security audit tools (Solidity, PR diffs, Dockerfile/K8s, OpenAPI, DNS/TLS) + [fored.id/audit](https://fored.id/audit). | Free samples / $0.01-$0.10 Base USDC |
 | [Qodo](https://www.qodo.ai/) | AI code review. Context-aware PR validation. | Free / Enterprise |
 | [CodeRabbit](https://coderabbit.ai/) | AI PR reviewer. Inline suggestions, security. | Free OSS / $15/mo |
 | [Snyk Code](https://snyk.io/) | AI security scanner. Real-time vuln detection. | Free / Enterprise |
