@@ -554,6 +554,7 @@
 | [Microsoft Security Copilot](https://microsoft.com/security/copilot) | Enterprise threat detection, incident response. |
 | [CrowdStrike Charlotte AI](https://crowdstrike.com) | AI security analyst. Threat hunting. |
 | [Prism Scanner](https://github.com/aidongise-cell/prism-scanner) | OSS security scanner for AI agent skills/plugins/MCP servers. Pre-install taint tracking, post-uninstall residue detection. |
+| [Scavenger Security Labs](https://api.leanupjs.org/docs) | Remote Streamable HTTP MCP (`https://api.leanupjs.org/mcp`) and Base USDC x402 pre-execution security suite (`v1.6.0`, 7 tools): scans untrusted MCP servers for `<IMPORTANT>` tool poisoning, hidden Unicode, unauthenticated exec tools, and SSRF (`mcp_server_check`), plus npm/PyPI supply-chain hooks, URLs, and EVM/Solana wallets & tokens ($0.01–$0.05/call; free discovery). |
 
 ---
 
