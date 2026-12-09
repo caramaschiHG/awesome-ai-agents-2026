@@ -106,11 +106,11 @@
 |-------|-------------|---------|
 | [Bolt.new](https://bolt.new) | Prompt to full-stack web app in browser. | Free / Paid |
 | [Lovable](https://lovable.dev) | Describe then build then deploy from chat. | Free / $20/mo |
+| [Taskade Genesis](https://www.taskade.com) | Prompt to hosted apps (CRM, client portals, invoices, booking). Taskade EVE workspace agent with memory and automations. Publish apps, custom domains, and client sign-in. | Free / Paid |
 | [v0 (Vercel)](https://v0.dev) | Prompt to React/Tailwind components. | Free / Pro |
 | [Replit Agent](https://replit.com) | Full-stack from prompt. Auto-deploys. | Free / $25/mo |
 | [PlayCode Agent](https://playcode.io) | Browser-based. English to websites. | $9.99/mo |
 | [Dyad](https://github.com/dyad-sh/dyad) | OSS. Local-first. No-code app builder. | Free (OSS) |
-| [Taskade Genesis](https://www.taskade.com) | Prompt to hosted apps (CRM, client portals, invoices, booking). Taskade EVE workspace agent with memory and automations. Publish apps, custom domains, and client sign-in. | Free / Paid |
 
 ---
 
