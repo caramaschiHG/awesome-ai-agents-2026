@@ -197,6 +197,7 @@
 | [Plasmate](https://github.com/plasmate-labs/plasmate) | Headless browser compiling HTML to structured JSON (SOM). 17.5x compression, 13 MCP tools. First browser tool on MCP Registry. Rust, Apache-2.0. |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | MCP server for Playwright + AI agents. |
 | [onUI](https://github.com/onllm-dev/onUI) | OSS browser extension and MCP server for annotation-first UI pair programming with AI agents. Chrome, Edge, Firefox. Privacy-first, local only. |
+| [Mearl](https://github.com/mearlhq/mearl) | OSS CLI, Skill & MCP toolkit for AI agents across signed-in Chrome (with live network/console debug & Fetch mocks), native macOS/Windows/Linux desktop apps, and real iOS/Android devices. Apache-2.0. |
 
 ---
 
