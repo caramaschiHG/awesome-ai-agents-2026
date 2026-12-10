@@ -95,6 +95,7 @@
 
 | Agent | Description | Pricing |
 |-------|-------------|---------|
+| [AdaptOrch](https://adaptorch.com) | Pre-merge verification and execution receipts for AI coding agents over MCP, CLI, and GitHub Actions. | Free (30 local receipts/mo) / from $19/mo (14-day trial) |
 | [Qodo](https://www.qodo.ai/) | AI code review. Context-aware PR validation. | Free / Enterprise |
 | [CodeRabbit](https://coderabbit.ai/) | AI PR reviewer. Inline suggestions, security. | Free OSS / $15/mo |
 | [Snyk Code](https://snyk.io/) | AI security scanner. Real-time vuln detection. | Free / Enterprise |
