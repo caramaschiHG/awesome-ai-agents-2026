@@ -361,6 +361,7 @@
 | [Perplexity Pro](https://perplexity.ai) | AI search with deep research mode. Real-time citations. | Free / $20/mo |
 | [DeerFlow](https://github.com/bytedance/deer-flow) | ByteDance OSS. Planning, tools, memory, execution. | Free (OSS) |
 | [GPT Researcher](https://github.com/assafelovic/gpt-researcher) | OSS autonomous comprehensive research. | Free (OSS) |
+| [Stock Expert AI Research](https://www.stockexpertai.com/mcp/research) | Read-only MCP server for US stock research: 0-100 scores, comparisons, screens, earnings. Dated provider figures. | Free |
 | [STORM](https://github.com/stanford-oval/storm) | Stanford. Writes Wikipedia-like articles from scratch. | Free (OSS) |
 
 ### Data Analysis
