@@ -89,6 +89,7 @@
 | [Copilot Workspace](https://githubnext.com/projects/copilot-workspace) | GitHub issue-to-PR agent. | Copilot sub |
 | [SWE-Agent](https://github.com/princeton-nlp/SWE-agent) | Princeton. Resolves real GitHub issues autonomously. | Free (OSS) |
 | [OpenHands](https://github.com/All-Hands-AI/OpenHands) | OSS autonomous software engineer (ex-OpenDevin). | Free (OSS) |
+| [ProPR](https://github.com/integry/propr) | Uses parallel coding agents in isolated Docker containers and Git worktrees to turn labeled GitHub issues into reviewable PRs with optional visual previews. | Free self-hosted core (Apache-2.0); [optional paid plans](https://propr.dev/pricing/) |
 | [Grok Build (xAI)](https://x.ai) | 8 parallel agents for code gen. Multi-agent "Society of Mind" architecture. | xAI sub |
 
 ### Code Review and Security
