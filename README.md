@@ -193,6 +193,7 @@
 | [MultiOn](https://multion.ai) | Reliable web automation API. CAPTCHA handling. |
 | [Browserbase](https://browserbase.com) | Cloud browser infra for agents. Headless at scale. |
 | [Airtop](https://airtop.ai) | Enterprise browser automation. AI integration. |
+| [x402.fored.id](https://x402.fored.id/mcp) | 330+ Base+Polygon USDC x402 paid developer & security APIs and 655+ remote MCP tools ([x402 manifest](https://x402.fored.id/.well-known/x402)). |
 | [Amazon Nova Act](https://aws.amazon.com/ai/nova/) | AWS browser automation. Enterprise reliability. |
 | [Plasmate](https://github.com/plasmate-labs/plasmate) | Headless browser compiling HTML to structured JSON (SOM). 17.5x compression, 13 MCP tools. First browser tool on MCP Registry. Rust, Apache-2.0. |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | MCP server for Playwright + AI agents. |
