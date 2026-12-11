@@ -461,6 +461,7 @@
 | Tool | Description |
 |------|-------------|
 | [Agentify](https://github.com/koriyoshi2041/agentify) | CLI to transform OpenAPI specs into 9 agent formats (MCP, AGENTS.md, Claude tools, etc.). `npx agentify-cli`. |
+| [EXSPEEDITE Freight & TMS AI Suite](https://github.com/stjmelliott/exspeedite-freight-mcp) | Zero-auth, read-only North America freight & TMS multi-protocol gateway: Streamable HTTP MCP v1.5.0 (24 tools), A2A v1.0 (`/a2a`), Microsoft NLWeb (`/ask`), 8 SHA-256 Agent Skills & 25/25 live eval benchmarks (`https://exspeedite.com/agentic-web-discovery`). MIT. |
 
 ---
 
