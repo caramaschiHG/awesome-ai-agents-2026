@@ -484,6 +484,7 @@
 | [Helicone](https://github.com/Helicone/helicone) | OSS LLM observability. One-line integration. |
 | [model-watchdog](https://github.com/feralghost/model-watchdog) | Auto-rollback when your AI agent config breaks it. Zero deps, single Python file. Probes health endpoint, reverts config on failure. |
 | [Weights and Biases Weave](https://wandb.ai/site/weave) | Trace and evaluate LLM apps. |
+| [Uncoil](https://uncoil.dev) | Hosted tracing for AI agents: tool calls, LLM calls, cost and failures per run. TypeScript and Python SDKs, EU data region, free tier. |
 
 ### Benchmarks
 
