@@ -461,6 +461,7 @@
 | Tool | Description |
 |------|-------------|
 | [Agentify](https://github.com/koriyoshi2041/agentify) | CLI to transform OpenAPI specs into 9 agent formats (MCP, AGENTS.md, Claude tools, etc.). `npx agentify-cli`. |
+| [MCP, x402, and A2A Wire Auditor](https://apify.com/epistemedeus/mcp-x402-wire-auditor) | Scores one public host for MCP, x402, and A2A. A host that is saved is billed. A run that saves nothing is not billed. |
 
 ---
 
