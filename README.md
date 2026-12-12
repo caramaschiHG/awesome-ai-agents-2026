@@ -346,6 +346,7 @@
 | [Instantly](https://instantly.ai) | AI cold email. Unlimited accounts. Smart rotation. | From $30/mo |
 | [Overloop CLI](https://github.com/sortlist/overloop-cli) | AI outbound CLI. Source 450M+ contacts, email + LinkedIn campaigns, conversations. Agent-native JSON output. | $69-99/mo |
 | [Lavender](https://lavender.ai) | AI email coach. Real-time scoring. | Free / $29/mo |
+| [MCPMails](https://github.com/FlicLabs/mcpmails-mcp) | Remote MCP server & HTTP x402 Base USDC router for physical USPS mail (postcards, First-Class & Certified Mail, checks, EDDM) and custom-domain agent email. | Pay-per-piece from $1.49 |
 
 ---
 
