@@ -390,6 +390,7 @@
 | [Milvus](https://github.com/milvus-io/milvus) | Cloud-native vector DB. Billion-scale. |
 | [Pinecone](https://pinecone.io) | Managed vector DB. Serverless. Low-latency. |
 | [iGPT](https://igpt.ai) | Email Intelligence API. Converts email threads into reasoning-ready JSON for agents. |
+| [KYB](https://github.com/alex09x/kyb) | Shared memory for coding agents: a self-hosted, Git-backed knowledge base of hosts, services, decisions, tasks and incidents. Hybrid keyword and vector search over MCP, CLI and HTTP API. MIT. |
 
 ---
 
