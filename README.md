@@ -461,6 +461,7 @@
 | Tool | Description |
 |------|-------------|
 | [Agentify](https://github.com/koriyoshi2041/agentify) | CLI to transform OpenAPI specs into 9 agent formats (MCP, AGENTS.md, Claude tools, etc.). `npx agentify-cli`. |
+| [DomainSense](https://github.com/FlicLabs/domainsense-mcp) | Zero-auth Streamable HTTP MCP server (`https://domainsense.org/mcp`) and Agent Skill for live IANA RDAP & Cloudflare DoH lookups, 1,435+ IANA TLD Atlas, 4-domain comparison, Verisign DNIB market pulse, and Stripe Checkout for Concierge Acquisition ($149) or Pro Monitoring ($19/mo). |
 
 ---
 
