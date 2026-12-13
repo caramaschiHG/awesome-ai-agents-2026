@@ -182,6 +182,7 @@
 | [Fellou](https://fellou.ai) | Transparent. Visual workflow editing. Agentic memory. | Beta |
 | [Genspark](https://genspark.ai) | 169+ on-device models. No internet required. | Free / Paid |
 | [Grok Computer](https://x.ai) | ⭐ **Upcoming** xAI desktop agent. Mouse control, app automation. | TBA |
+| [Incredible](https://www.incredible.one) | Mac & Windows desktop AI agents across browser, local files, 3,000+ apps & custom MCP servers. Plain Markdown memory, approval checkpoints. | From $25/mo (7-day trial) |
 
 ### Developer Infrastructure
 
