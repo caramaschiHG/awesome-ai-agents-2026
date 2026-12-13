@@ -461,6 +461,7 @@
 | Tool | Description |
 |------|-------------|
 | [Agentify](https://github.com/koriyoshi2041/agentify) | CLI to transform OpenAPI specs into 9 agent formats (MCP, AGENTS.md, Claude tools, etc.). `npx agentify-cli`. |
+| [BaseGuard x402 Oracle](https://github.com/m-yusufuysal/x402) | 46 pay-per-call x402 v2 & MCP APIs ($0.001–$0.02 USDC on Base & Solana, no API key): token/SPL risk audits, tx firewall, Base/Solana RPC, multi-LLM router & AI image/NLP (`https://baseguard.xyz/mcp`, `npx -y @baseguard1324/x402-oracle`). |
 
 ---
 
