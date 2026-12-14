@@ -99,6 +99,7 @@
 | [CodeRabbit](https://coderabbit.ai/) | AI PR reviewer. Inline suggestions, security. | Free OSS / $15/mo |
 | [Snyk Code](https://snyk.io/) | AI security scanner. Real-time vuln detection. | Free / Enterprise |
 | [PR-Agent](https://github.com/Codium-ai/pr-agent) | OSS AI PR reviewer. Auto-describe, review, improve. | Free (OSS) |
+| [QuorumProof](https://quorumproof.com/docs/) | Read-only Streamable HTTP MCP server (`https://quorumproof.com/mcp`) and MIT offline verifier CLI for deterministic DNS/DMARC/SPF/CAA/DNSSEC audits, .NET vs SQL Server rounding checks, and AWS RDS calculators. | Free / OSS (MIT) |
 
 ### App Builders (Prompt-to-App)
 
