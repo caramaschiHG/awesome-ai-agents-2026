@@ -461,6 +461,7 @@
 | Tool | Description |
 |------|-------------|
 | [Agentify](https://github.com/koriyoshi2041/agentify) | CLI to transform OpenAPI specs into 9 agent formats (MCP, AGENTS.md, Claude tools, etc.). `npx agentify-cli`. |
+| [Teleion Org Brain](https://github.com/aidonerightcorp/teleion-org-brain-grok-plugin) | Revision-locked company policy, pricing, and SOP lookup over remote OAuth 2.1 Streamable HTTP MCP (`2025-11-25`) with deterministic `HOLD` verdicts on unapproved drafts. |
 
 ---
 
