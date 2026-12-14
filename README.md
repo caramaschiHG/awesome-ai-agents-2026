@@ -573,6 +573,7 @@
 | [Headspace Health](https://www.headspace.com/) | Meditation + mental health. CBT-based courses, sleep, stress. Clinical partnerships. | Free / $12.99/mo |
 | [Akili Interactive](https://www.akiliinteractive.com/) | FDA-cleared cognitive training. Video game-based digital medicine for ADHD. Neuroplasticity-focused. | Prescription only |
 | [Ginger](https://ginger.com/) | On-demand mental healthcare. AI coaching + live therapists. CBT, DBT, mindfulness. Employer-sponsored. | Free (via employer) / $99/mo |
+| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | 5 installable SKILL.md clinical & WHO Asia-Pacific nutrition skills, zero-auth Remote MCP (`https://healthvietnam.com/mcp`, 13 clinical calculators), 16 free browser-private web calculators, and 15-language health directory. | Free (CC BY 4.0) |
 
 ---
 
