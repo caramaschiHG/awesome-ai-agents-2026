@@ -80,6 +80,7 @@
 | [Kilo Code](https://kilocode.ai) | Structured modes. Tighter context. | Free + API |
 | [OpenCode](https://github.com/opencode-ai/opencode) | BYOK terminal agent for Cursor refugees. | Free + API |
 | [Caliber](https://github.com/caliber-ai-org/ai-setup) | CLI that fingerprints projects and generates/syncs AI agent configs (CLAUDE.md, .cursor/rules/, AGENTS.md). Scores quality. | Free + API |
+| [HachiNeo](https://github.com/chenshi723/hachineo) | Free, zero-telemetry pure-native 144Hz Android AI coding workstation running the official unmodified Antigravity CLI (`agy`) and Gemini locally with 329 no-root Termux Linux tools, tabbed terminal, Android 16+ native Work Island, MCP support, and 304 Lean 4 verified theorems. | Free + API |
 
 ### Autonomous Software Engineers
 
