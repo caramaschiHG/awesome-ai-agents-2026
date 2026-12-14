@@ -433,6 +433,7 @@
 |----------|-------------|---------|
 | [ChatGPT](https://chat.openai.com) | GPTs, Deep Research, Canvas, Agent Mode, vision. GPT-5.4 (monthly updates). | Free / $20+/mo |
 | [Claude](https://claude.ai) | Tool use, computer control, MCP, code exec. Chrome, Excel, Cowork. Claude Sonnet 5 / Opus 4.6. | Free / $20+/mo |
+| [CodeVibe](https://quantiya.ai/codevibe/?utm_source=github&utm_medium=community&utm_campaign=agy1_w1_awesome_pr_w2) | Local orchestration shell and iOS/Android companion for Claude Code, Codex CLI, and Antigravity with isolated Git worktrees and independent code review. | Free / $14.99/mo Pro / $29.99/mo Max |
 | [Gemini](https://gemini.google.com) | Deep Think, Gems, multi-modal. Gemini 3.1 Pro. 1M tokens. Google ecosystem. | Free / $19.99+/mo |
 | [Grok](https://x.ai) | Real-time X data. Grok 4.20. Multi-agent Society of Mind. Image gen. | X Premium+ |
 | [Meta AI](https://meta.ai) | Llama-powered. WhatsApp/Messenger. Manus acquisition. | Free |
