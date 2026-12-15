@@ -476,6 +476,7 @@
 
 | Tool | Description |
 |------|-------------|
+| [Agentrail](https://github.com/agentrail-co/agentrail) | Apache-2.0 agent-readiness CLI (139 checks), GitHub Action, deterministic journey linker, and self-hosted simulation core. |
 | [Langfuse](https://github.com/langfuse/langfuse) | OSS LLM observability. Traces, evals, prompts. |
 | [LangSmith](https://smith.langchain.com) | LangChain platform. Tracing, testing, evaluation. |
 | [model-watchdog](https://github.com/feralghost/model-watchdog) | Auto-rollback for AI agent config changes. Monitors health endpoint, reverts config + restarts service on failures. Zero deps. |
