@@ -147,6 +147,7 @@
 | [MagiC](https://github.com/kienbui1995/magic) | Go/Py | Kubernetes for AI agents. Manages any agent from any framework. Routing, cost control, DAG workflows, circuit breaker. |
 | [DeerFlow](https://github.com/bytedance/deer-flow) | Py | ByteDance. No.1 GitHub Trending Feb 2026. 25k+ stars. |
 | [AXME](https://github.com/AxmeAI/axme) | Py/TS/Go/Java/.NET | Durable coordination. Crash recovery, human approval gates, kill switch. Open protocol (AXP). |
+| [PodGents](https://github.com/podgents/podgents) | Go/TS | Self-hosted multi-agent workspace for 30+ coding CLIs (Claude Code, Codex, Gemini CLI & more). Single Go binary + Postgres 16. |
 
 ### Lightweight / Minimalist
 
