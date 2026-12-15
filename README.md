@@ -188,6 +188,7 @@
 | Tool | Description |
 |------|-------------|
 | [Browser Use](https://github.com/browser-use/browser-use) | OSS browser agent library. Used by Manus. |
+| [computer-use-mini](https://github.com/joenayer/computer-use-mini) | Single Rust binary MCP server for local desktop + signed-in Chrome automation over one HTTPS URL (~8 MB idle RAM, zero containers). |
 | [Skyvern](https://github.com/Skyvern-AI/skyvern) | Vision-driven. GPT-4V navigation without coded selectors. |
 | [Agent S2 (Simular)](https://github.com/simular-ai/Agent-S) | OSS GUI automation framework. |
 | [MultiOn](https://multion.ai) | Reliable web automation API. CAPTCHA handling. |
