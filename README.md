@@ -489,6 +489,7 @@
 
 | Benchmark | Description |
 |-----------|-------------|
+| [AI Agent Bench](https://aiagentbench.com) | Independent meta-benchmark aggregating ShellBench (OpenClaw/Pi/Hermes/Codex/Claude Code), Terminal-Bench 4.1, SWE-bench Pro Private, OSWorld & tau-knowledge with harness attribution and cost data. |
 | [SWE-bench](https://github.com/princeton-nlp/SWE-bench) | Industry standard for coding agents. Top: 80.9% (Claude Opus 4.6). |
 | [AgentBench](https://github.com/THUDM/AgentBench) | 8-environment LLM agent benchmark. |
 | [Terminal-Bench](https://terminalbench.com) | Terminal agent performance. GPT-5.4 leads at 77.3%. |
