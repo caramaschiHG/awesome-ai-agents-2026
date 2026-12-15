@@ -211,6 +211,7 @@
 | [Bland AI](https://bland.ai) | Outbound call automation. CRM integration. SOC2/HIPAA. | Usage-based |
 | [Voiceflow](https://voiceflow.com) | No-code voice and chat builder. Drag-and-drop. | Free / $50+/mo |
 | [Synthflow](https://synthflow.ai) | No-code voice agents for SMBs. Templates. | From $29/mo |
+| [Phoneline](https://phoneline.ai) | 24/7 AI phone receptionist for SMBs, trades, restaurants, and online stores. Trained from website in 60s. | $19/mo (30-day trial) |
 | [PolyAI](https://poly.ai) | Enterprise. Natural multi-turn. Hospitality/retail. | Enterprise |
 | [Retell AI](https://retellai.com) | Human-like voice agents. Multi-language. Telephony. | Usage-based |
 | [HeyGen](https://heygen.com) | Talking avatars. Voice cloning. Lip-sync translation. | From $24/mo |
