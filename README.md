@@ -461,6 +461,7 @@
 | Tool | Description |
 |------|-------------|
 | [Agentify](https://github.com/koriyoshi2041/agentify) | CLI to transform OpenAPI specs into 9 agent formats (MCP, AGENTS.md, Claude tools, etc.). `npx agentify-cli`. |
+| [open-backlink-kit](https://github.com/Alexanderhe1212/open-backlink-kit) | Zero-dependency MIT CLI, 7-tool local stdio MCP server, and Agent Skill (`SKILL.md`) for 12-point technical SEO & GEO (AI search) auditing and anchor-risk checks. |
 
 ---
 
