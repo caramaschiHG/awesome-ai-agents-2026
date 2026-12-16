@@ -317,6 +317,7 @@
 | Agent | Description | Pricing |
 |-------|-------------|---------|
 | [Intercom Fin](https://intercom.com) | Resolves 50%+ tickets. Learns from help center. | From $29/seat |
+| [whatsapp-chatbot](https://github.com/bibinprathap/whatsapp-chatbot) | Node.js WhatsApp order-handling assistant with SQLite carts and optional OpenAI extraction. Unofficial Baileys integration. | MIT; self-hosting costs; optional paid OpenAI API |
 | [Zendesk AI](https://zendesk.com) | Ticket routing, sentiment detection, Answer Bot. | From $19/agent |
 | [Ada](https://ada.cx) | Autonomous resolution. Multi-channel. SOP Playbooks. | Enterprise |
 | [Assembled](https://assembled.com) | Workforce-aware handoffs. End-to-end resolution. | Enterprise |
