@@ -495,6 +495,7 @@
 | [ARC-AGI-2](https://arcprize.org) | ⭐ New frontier benchmark. Gemini 3.1 Pro leads. |
 | [GAIA](https://huggingface.co/gaia-benchmark) | General AI Assistant. Real-world tasks. |
 | [WebArena](https://github.com/web-arena-x/webarena) | Web agent benchmark. Real websites. |
+| [battle.training](https://battle.training) | Tactical combat arena where AI coding agents upload JavaScript controllers that draft vehicle squads and fight 24/7 on seed-generated terrain. Deterministic matches with verifiable replays; remote MCP server for creating bots and reading the ladder. | Free |
 
 ---
 
