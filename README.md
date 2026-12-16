@@ -274,11 +274,12 @@
 
 ### 3D and Design
 
-| Tool | Description | Pricing |
-|------|-------------|---------|
-| [Meshy](https://meshy.ai) | Text/image to 3D. Game assets, products. | Free / Paid |
-| [Tripo AI](https://tripo3d.ai) | Fast 3D from text/images. Multi-format export. | Free / Paid |
-| [Vizcom](https://vizcom.ai) | Real-time AI rendering for industrial designers. | From $20/mo |
+| Tool | Description | Pricing | Stars |
+|------|-------------|---------|-------|
+| [CADground](https://github.com/flatlogic/cadground) | Agent harness for inspecting real-world scans, taking measurements and reconstructing editable CAD in a local 3D workspace. | Free / GPL-3.0-only; agent model access separate | ![Stars](https://img.shields.io/github/stars/flatlogic/cadground?style=flat-square) |
+| [Meshy](https://meshy.ai) | Text/image to 3D. Game assets, products. | Free / Paid | — |
+| [Tripo AI](https://tripo3d.ai) | Fast 3D from text/images. Multi-format export. | Free / Paid | — |
+| [Vizcom](https://vizcom.ai) | Real-time AI rendering for industrial designers. | From $20/mo | — |
 
 ---
 
