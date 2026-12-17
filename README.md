@@ -197,6 +197,7 @@
 | [Plasmate](https://github.com/plasmate-labs/plasmate) | Headless browser compiling HTML to structured JSON (SOM). 17.5x compression, 13 MCP tools. First browser tool on MCP Registry. Rust, Apache-2.0. |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | MCP server for Playwright + AI agents. |
 | [onUI](https://github.com/onllm-dev/onUI) | OSS browser extension and MCP server for annotation-first UI pair programming with AI agents. Chrome, Edge, Firefox. Privacy-first, local only. |
+| [Tai'e AIOS](https://github.com/TangGee/taie-aios) | Custom AOSP 15 AI-native mobile OS with concurrent virtual-display Android GUI automation, direct `InputDispatcher` touch guarding, 14 MCP phone tools, and an on-device Debian 12 ARM64 multi-agent runtime. Apache-2.0. |
 
 ---
 
