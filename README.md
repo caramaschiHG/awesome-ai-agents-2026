@@ -461,6 +461,7 @@
 | Tool | Description |
 |------|-------------|
 | [Agentify](https://github.com/koriyoshi2041/agentify) | CLI to transform OpenAPI specs into 9 agent formats (MCP, AGENTS.md, Claude tools, etc.). `npx agentify-cli`. |
+| [HopBase](https://hop-base.com) | Unified OpenAI/Anthropic-compatible AI gateway for Claude, Codex/GPT, Gemini, DeepSeek, Seedance, Kling, and Wan 3.0 with OpenAPI 3.1, `llms.txt`, and a read-only MCP management server (`com.hop-base/mcp`). |
 
 ---
 
