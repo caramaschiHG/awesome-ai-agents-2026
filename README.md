@@ -424,6 +424,7 @@
 | [KinBot](https://github.com/MarlBurroW/kinbot) | Self-hosted AI agent platform. Persistent memory (hybrid search + LLM re-ranking), 23+ providers (including Ollama), plugin store, mini-apps SDK, cron scheduling, 6 messaging channels. SQLite, runs on a Pi. |
 | [Anything LLM](https://github.com/Mintplex-Labs/anything-llm) | All-in-one AI app. RAG, agents. Desktop + Docker. |
 | [DB-GPT](https://github.com/eosphoros-ai/DB-GPT) | Data interaction with local LLM. 100% private. |
+| [Threebot](https://github.com/swk-tools/threebot) | MIT self-hosted personal AI agents app built on T3 Code. Persistent Markdown memory, scheduled routines, encrypted local Vault, MCP integrations, and mobile PWA using existing Claude, Codex, or Gemini subscriptions. |
 
 ---
 
