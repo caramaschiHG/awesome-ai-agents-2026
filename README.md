@@ -108,6 +108,7 @@
 | [Lovable](https://lovable.dev) | Describe then build then deploy from chat. | Free / $20/mo |
 | [v0 (Vercel)](https://v0.dev) | Prompt to React/Tailwind components. | Free / Pro |
 | [Replit Agent](https://replit.com) | Full-stack from prompt. Auto-deploys. | Free / $25/mo |
+| [Silt](https://silt.app) | Design on your live React app with Claude Code, Codex or Cursor on a visual canvas; every change opens as a GitHub pull request with before and after screenshots. | Free / $25/mo |
 | [PlayCode Agent](https://playcode.io) | Browser-based. English to websites. | $9.99/mo |
 | [Dyad](https://github.com/dyad-sh/dyad) | OSS. Local-first. No-code app builder. | Free (OSS) |
 
