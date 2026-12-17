@@ -461,6 +461,7 @@
 | Tool | Description |
 |------|-------------|
 | [Agentify](https://github.com/koriyoshi2041/agentify) | CLI to transform OpenAPI specs into 9 agent formats (MCP, AGENTS.md, Claude tools, etc.). `npx agentify-cli`. |
+| [GiftAnalyzer](https://giftanalyzer.com/mcp-server) | AI gift finder web app, remote Streamable HTTP MCP server (`https://giftanalyzer.com/mcp`), and HTTP x402 Base Mainnet USDC API (`$0.15–$0.50`/call) analyzing public social profiles and curating real gifts across eBay, Etsy, Amazon, and Open Library. [GitHub](https://github.com/theguysaccount/giftanalyzer-mcp). |
 
 ---
 
