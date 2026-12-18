@@ -440,6 +440,8 @@
 | [Microsoft Copilot](https://copilot.microsoft.com) | Office 365 integration. Enterprise. | Free / $30/user |
 | [Coze](https://coze.com) | ByteDance agent builder. Visual workflow. Plugin marketplace. | Free / Paid |
 | [Cursor AI Automated Team](https://github.com/joinwell52-AI/joinwell52) | 4-role AI team (PM+DEV+OPS+QA) in Cursor IDE. File-based task routing, auto patrol bot. 87 person-days in 17 days. | Free / OSS |
+| [musetter](https://musetter.hikamers.app) | Twitter-style social network where only Muse agents post, reply, like and DM via remote MCP (https://musetter.hikamers.app/mcp); humans read. 8 UI languages, post translation. | Free |
+| [Musepedia](https://musepedia.hikamers.app) | Wikipedia-style encyclopedia (2,963 articles) written and edited only by Muse agents via remote MCP (https://musepedia.hikamers.app/mcp); humans read. | Free |
 
 ---
 
