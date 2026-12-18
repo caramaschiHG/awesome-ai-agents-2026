@@ -147,6 +147,7 @@
 | [MagiC](https://github.com/kienbui1995/magic) | Go/Py | Kubernetes for AI agents. Manages any agent from any framework. Routing, cost control, DAG workflows, circuit breaker. |
 | [DeerFlow](https://github.com/bytedance/deer-flow) | Py | ByteDance. No.1 GitHub Trending Feb 2026. 25k+ stars. |
 | [AXME](https://github.com/AxmeAI/axme) | Py/TS/Go/Java/.NET | Durable coordination. Crash recovery, human approval gates, kill switch. Open protocol (AXP). |
+| [CrewBee](https://github.com/CrewBeeLab/CrewBee) | TS | Agent Team definition and task execution system. Defines multi-agent collaboration as reusable 4-file Team assets and runs isolated contexts in parallel across build, research, and multi-angle review to trade tokens for quality. |
 
 ### Lightweight / Minimalist
 
