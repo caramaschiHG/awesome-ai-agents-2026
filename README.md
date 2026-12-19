@@ -276,6 +276,7 @@
 
 | Tool | Description | Pricing |
 |------|-------------|---------|
+| [BlenderAPI](https://blenderapi.com/mcp) | Remote MCP server that lets coding agents render .blend files with Blender Cycles on NVIDIA GPUs. Free preflight and quotes, hard spend cap per render. | Paid, from $5 prepaid |
 | [Meshy](https://meshy.ai) | Text/image to 3D. Game assets, products. | Free / Paid |
 | [Tripo AI](https://tripo3d.ai) | Fast 3D from text/images. Multi-format export. | Free / Paid |
 | [Vizcom](https://vizcom.ai) | Real-time AI rendering for industrial designers. | From $20/mo |
