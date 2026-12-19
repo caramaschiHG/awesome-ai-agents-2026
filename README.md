@@ -294,6 +294,7 @@
 | [Activepieces](https://github.com/activepieces/activepieces) | OSS Zapier alternative with AI. | Free (OSS) |
 | [Temporal](https://github.com/temporalio/temporal) | Durable execution for long-running agent workflows. | Free / Cloud |
 | [Mission Control](https://github.com/MeisnerDan/mission-control) | Cockpit for the agentic era — manage AI agent swarms with autonomous daemon, Field Ops for real-world execution, and approval workflows. | Free (OSS) |
+| [Momentum AI (AI Managed Agents)](https://agents.needmomentum.com/ai-managed-agents/) | Managed AI agents for businesses, IT teams, and MSPs (voice receptionists, inbox triage, reporting, site watch, lab-tested AI DBA health checks) with human sign-off and a public proof ledger. | Free tools / Managed |
 
 ### No-Code Agent Builders
 
