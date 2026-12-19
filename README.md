@@ -346,6 +346,7 @@
 | [Instantly](https://instantly.ai) | AI cold email. Unlimited accounts. Smart rotation. | From $30/mo |
 | [Overloop CLI](https://github.com/sortlist/overloop-cli) | AI outbound CLI. Source 450M+ contacts, email + LinkedIn campaigns, conversations. Agent-native JSON output. | $69-99/mo |
 | [Lavender](https://lavender.ai) | AI email coach. Real-time scoring. | Free / $29/mo |
+| [traxy](https://traxy.ai) | AI GTM engine and remote MCP server (`https://api.traxy.ai/api/v1/mcp`) for B2B ICP lead discovery, buying-signal tracking, and LinkedIn/email outbound drafting with user approval. | Paid |
 
 ---
 
