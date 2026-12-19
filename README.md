@@ -162,6 +162,7 @@
 
 | Collection | Description |
 |------------|-------------|
+| [n8n AI Growth Workflows (Lite)](https://github.com/Owen7563stu/n8n-ai-growth-workflows-lite) | Free MIT n8n 1.x starter workflow templates for Hacker News buying-intent radar, public pricing monitoring, and B2B lead ICP qualification, with optional MCP config for Claude Desktop and Cursor. |
 | [OpenClaw Agent Templates](https://github.com/mergisi/awesome-openclaw-agents) | 177 production-ready SOUL.md configs across 24 categories (PM, SEO, DevOps, Writer, Support). Copy-paste ready for [OpenClaw](https://github.com/openclaw/openclaw). Visual deploy via [CrewClaw](https://crewclaw.com). |
 
 ---
