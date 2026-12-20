@@ -389,6 +389,7 @@
 | [Qdrant](https://github.com/qdrant/qdrant) | High-performance vector DB in Rust. |
 | [Milvus](https://github.com/milvus-io/milvus) | Cloud-native vector DB. Billion-scale. |
 | [Pinecone](https://pinecone.io) | Managed vector DB. Serverless. Low-latency. |
+| [WebReader](https://api.market/store/inducive/webreader) | URL → clean, LLM-ready Markdown plus structured metadata (title, author, date, image, description) API for RAG ingestion and agent tools. Deterministic fetch + parse, no LLM in the path. Free trial + paid from $9/mo. |
 | [iGPT](https://igpt.ai) | Email Intelligence API. Converts email threads into reasoning-ready JSON for agents. |
 
 ---
