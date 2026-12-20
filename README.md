@@ -390,6 +390,7 @@
 | [Milvus](https://github.com/milvus-io/milvus) | Cloud-native vector DB. Billion-scale. |
 | [Pinecone](https://pinecone.io) | Managed vector DB. Serverless. Low-latency. |
 | [iGPT](https://igpt.ai) | Email Intelligence API. Converts email threads into reasoning-ready JSON for agents. |
+| [CleanTranscript](https://cleantranscript.com/mcp) | Free, zero-auth Streamable HTTP Remote MCP server and [MIT CLI](https://github.com/zhaolinnan12/youtube-transcript-toolkit) that converts YouTube captions into clean, timestamp-free prose and Obsidian Markdown (cuts LLM input tokens by 40–60%). |
 
 ---
 
