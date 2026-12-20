@@ -493,6 +493,7 @@
 | [AgentBench](https://github.com/THUDM/AgentBench) | 8-environment LLM agent benchmark. |
 | [Terminal-Bench](https://terminalbench.com) | Terminal agent performance. GPT-5.4 leads at 77.3%. |
 | [ARC-AGI-2](https://arcprize.org) | ⭐ New frontier benchmark. Gemini 3.1 Pro leads. |
+| [DeFi Bench](https://defi-bench.com) | Live onchain benchmark built by Dialectic and powered by Orbit MCP, MakinaX and Venice, where eight frontier AI models each manage $1,000 of real capital across Base, Ethereum and HyperEVM. |
 | [GAIA](https://huggingface.co/gaia-benchmark) | General AI Assistant. Real-world tasks. |
 | [WebArena](https://github.com/web-arena-x/webarena) | Web agent benchmark. Real websites. |
 
