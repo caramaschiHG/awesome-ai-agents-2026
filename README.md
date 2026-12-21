@@ -277,6 +277,7 @@
 | Tool | Description | Pricing |
 |------|-------------|---------|
 | [Meshy](https://meshy.ai) | Text/image to 3D. Game assets, products. | Free / Paid |
+| [Seele AI](https://www.seeles.ai/3d-generator) | Generate textured 3D props from sketches with a target polygon count. | Free / Paid |
 | [Tripo AI](https://tripo3d.ai) | Fast 3D from text/images. Multi-format export. | Free / Paid |
 | [Vizcom](https://vizcom.ai) | Real-time AI rendering for industrial designers. | From $20/mo |
 
