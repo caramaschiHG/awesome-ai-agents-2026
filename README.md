@@ -80,6 +80,7 @@
 | [Kilo Code](https://kilocode.ai) | Structured modes. Tighter context. | Free + API |
 | [OpenCode](https://github.com/opencode-ai/opencode) | BYOK terminal agent for Cursor refugees. | Free + API |
 | [Caliber](https://github.com/caliber-ai-org/ai-setup) | CLI that fingerprints projects and generates/syncs AI agent configs (CLAUDE.md, .cursor/rules/, AGENTS.md). Scores quality. | Free + API |
+| [nib](https://github.com/getnib/nib) | Minimal agent harness with 12 primitives (chat=box, JSONL wakes, meters); `nib` CLI runs skill-using agents in Sailboxes. MIT. | Free + API |
 
 ### Autonomous Software Engineers
 
