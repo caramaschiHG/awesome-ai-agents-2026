@@ -471,6 +471,7 @@
 | Tool | Description |
 |------|-------------|
 | [Entroly](https://github.com/juyterman1000/entroly) | Context engineering engine. 100% codebase visibility with 78% fewer tokens. Knapsack-optimal selection, SimHash dedup, RL from response quality. Rust engine, <10ms. MCP + HTTP proxy. |
+| [MCPXray](https://github.com/VSForce/mcpxray) | Local MCP context-window token profiler, plaintext secret auditor, and non-destructive server switchboard across Claude Code, Cursor, VS Code, Windsurf, and Gemini CLI (`npx @k1yr5/mcpxray` + VS Code extension). MIT. |
 
 ### Tracing and Monitoring
 
