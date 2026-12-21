@@ -212,6 +212,7 @@
 | [Voiceflow](https://voiceflow.com) | No-code voice and chat builder. Drag-and-drop. | Free / $50+/mo |
 | [Synthflow](https://synthflow.ai) | No-code voice agents for SMBs. Templates. | From $29/mo |
 | [PolyAI](https://poly.ai) | Enterprise. Natural multi-turn. Hospitality/retail. | Enterprise |
+| [PTALK](https://en.ptalkai.com/) | AI voice hardware OEM/ODM platform and multilingual conversational smart devices across nine languages (including the Wi-Fi PTALKALLRUN AI Photo Frame and Yibobo 4G AI Pocket Translator). | Enterprise / Hardware |
 | [Retell AI](https://retellai.com) | Human-like voice agents. Multi-language. Telephony. | Usage-based |
 | [HeyGen](https://heygen.com) | Talking avatars. Voice cloning. Lip-sync translation. | From $24/mo |
 | [Synthesia](https://synthesia.io) | AI video avatars. 120+ languages. Enterprise. | From $22/mo |
