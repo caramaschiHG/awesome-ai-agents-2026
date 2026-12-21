@@ -489,6 +489,7 @@
 
 | Benchmark | Description |
 |-----------|-------------|
+| [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) | Scripted tutor-agent behavior benchmark for confirmation, restricted actions and source quoting; includes a no-network mock runner and code-based judging. |
 | [SWE-bench](https://github.com/princeton-nlp/SWE-bench) | Industry standard for coding agents. Top: 80.9% (Claude Opus 4.6). |
 | [AgentBench](https://github.com/THUDM/AgentBench) | 8-environment LLM agent benchmark. |
 | [Terminal-Bench](https://terminalbench.com) | Terminal agent performance. GPT-5.4 leads at 77.3%. |
