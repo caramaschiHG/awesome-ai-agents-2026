@@ -191,6 +191,7 @@
 | [Skyvern](https://github.com/Skyvern-AI/skyvern) | Vision-driven. GPT-4V navigation without coded selectors. |
 | [Agent S2 (Simular)](https://github.com/simular-ai/Agent-S) | OSS GUI automation framework. |
 | [MultiOn](https://multion.ai) | Reliable web automation API. CAPTCHA handling. |
+| [FetchX](https://fetchx.ai) | Web scraping API and web unblocker for agents. Send a URL and it moves from plain HTTP to proxies and a real browser when a site needs it, returning markdown, text, links, JSON or a screenshot. Hosted MCP server available. |
 | [Browserbase](https://browserbase.com) | Cloud browser infra for agents. Headless at scale. |
 | [Airtop](https://airtop.ai) | Enterprise browser automation. AI integration. |
 | [Amazon Nova Act](https://aws.amazon.com/ai/nova/) | AWS browser automation. Enterprise reliability. |
