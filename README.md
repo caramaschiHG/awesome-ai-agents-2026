@@ -464,6 +464,8 @@
 
 ---
 
+- **[SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp)** - Free open-source (MIT) GEO/SEO technical audit MCP server checking 16 AI crawlers in robots.txt, llms.txt, XML sitemaps, and SSR meta/JSON-LD/page structure locally, plus optional SupaSEO cloud GEO tools.
+
 ## 🔍 Observability and Evaluation
 
 ### Context Optimization
