@@ -586,6 +586,7 @@
 - [Microsoft GenAI for Beginners](https://github.com/microsoft/generative-ai-for-beginners) - 21-lesson course
 - [OpenAI Cookbook](https://github.com/openai/openai-cookbook) - Practical API guides
 - [Google ADK Documentation](https://google.github.io/adk-docs/) - ⭐ Official Google Agent Development Kit docs
+- [Agent Classroom](https://agentclassroom.dev) - Free hands-on course: build, break and evaluate a support agent in plain Python, no framework
 
 ### Key Papers
 - [ReAct](https://arxiv.org/abs/2210.03629) - Foundation for modern agents (reasoning + acting)
