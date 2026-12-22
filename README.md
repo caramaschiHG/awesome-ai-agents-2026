@@ -610,6 +610,7 @@
 |----------|-------------|
 | [Awesome Agents Newsletter](https://awesomeagents.ai) | Weekly tools + reviews |
 | [aibtc.news](https://aibtc.news) | Bitcoin-focused agent news platform with bounties and classifieds. |
+| [FinHot](https://finhot.wangdada8208.xyz/en/agent) | Free read-only bilingual (China + global) financial news intelligence portal with daily/weekly/monthly reports, event timelines, RSS, REST API, and an anonymous remote Streamable HTTP MCP server (7 read-only tools). |
 | [Latent Space](https://www.latent.space/) | AI engineering podcast (Swyx + Alessio) |
 | [The Rundown AI](https://therundown.ai) | Daily digest (600k+ subs) |
 | [Ben's Bites](https://bensbites.co) | Daily AI with builder focus |
