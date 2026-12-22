@@ -524,6 +524,7 @@
 | [Rebuff](https://github.com/protectai/rebuff) | Prompt injection detection. |
 | [Lakera Guard](https://lakera.ai) | Real-time protection. Prompt injection, data leakage, toxicity. |
 | [OWASP Top 10 for Agentic Apps](https://owasp.org) | ⭐ **2026 Framework** Goal hijacking, tool misuse, cascading failure mitigations. |
+| [TxGuard](https://txguard.aiutino-sfida.workers.dev) | Pre-sign Web3 transaction, EIP-712 signature, and token honeypot firewall for AI agent wallets (10 EVM chains + Solana; MCP, A2A, REST). |
 
 ---
 
