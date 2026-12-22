@@ -461,6 +461,7 @@
 | Tool | Description |
 |------|-------------|
 | [Agentify](https://github.com/koriyoshi2041/agentify) | CLI to transform OpenAPI specs into 9 agent formats (MCP, AGENTS.md, Claude tools, etc.). `npx agentify-cli`. |
+| [Veselo](https://veselo.ai) | Hosted OpenAI- and Anthropic-compatible AI API (205 text, video, image, speech, music, and embedding models) with a remote Streamable HTTP MCP server (`https://veselo.ai/mcp`, OAuth 2.1), CLI (`npx veselo-ai`), and TypeScript/Go/PHP SDKs. |
 
 ---
 
