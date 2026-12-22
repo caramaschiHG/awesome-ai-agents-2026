@@ -182,6 +182,7 @@
 | [Fellou](https://fellou.ai) | Transparent. Visual workflow editing. Agentic memory. | Beta |
 | [Genspark](https://genspark.ai) | 169+ on-device models. No internet required. | Free / Paid |
 | [Grok Computer](https://x.ai) | ⭐ **Upcoming** xAI desktop agent. Mouse control, app automation. | TBA |
+| [UltraDive](https://github.com/ReallyFloppyPenguin/UltraDive) | OSS (MIT) desktop computer-use agent for Windows, macOS, Linux. Voice or text. Claude, OpenRouter, Ollama, local models. | Free (OSS) |
 
 ### Developer Infrastructure
 
