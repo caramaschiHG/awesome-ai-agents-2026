@@ -261,6 +261,7 @@
 | [Wan 2.1](https://github.com/Wan-Video/Wan2.1) | Best free OSS video gen. Self-hostable. No limits. | Free (OSS) |
 | [HunyuanVideo](https://github.com/Tencent/HunyuanVideo) | Tencent OSS. Consumer GPU. Multi-style. | Free (OSS) |
 | [LTX Video](https://github.com/Lightricks/LTX-Video) | OSS. Licensed data. Clear commercial terms. | Free (OSS) |
+| [MartLLM](https://martllm.com/docs/mcp) | Hosted API, OpenAI/Anthropic compatible, product page to JSON then ad video. Quotes each call with a cost ceiling. | No free tier, ~$0.05/5s clip |
 
 ### Music and Audio
 
