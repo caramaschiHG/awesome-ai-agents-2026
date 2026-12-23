@@ -182,6 +182,7 @@
 | [Fellou](https://fellou.ai) | Transparent. Visual workflow editing. Agentic memory. | Beta |
 | [Genspark](https://genspark.ai) | 169+ on-device models. No internet required. | Free / Paid |
 | [Grok Computer](https://x.ai) | ⭐ **Upcoming** xAI desktop agent. Mouse control, app automation. | TBA |
+| [BlueBlox](https://blueblox.global) | Native Chrome/Edge/Firefox AI sidebar (`1.18 MB`, `5+1` MV3 perms) with user-triggered declarative browser tools, live `<canvas>`/SVG chart reading, `5 MB` file Q&A, `58`-lang in-place translation, and side-by-side Gemini 4 Helium + DeepSeek V4.1 Flash. | Free (No Login) |
 
 ### Developer Infrastructure
 
