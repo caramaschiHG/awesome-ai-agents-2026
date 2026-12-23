@@ -476,6 +476,7 @@
 
 | Tool | Description |
 |------|-------------|
+| [Agent Cost Guard](https://github.com/iiankitsingh/agent-cost-guard) | Offline CLI that estimates AI agent token cost across models before a run and exits with code 2 if it would cross a set budget cap. Zero dependencies, MIT. |
 | [Langfuse](https://github.com/langfuse/langfuse) | OSS LLM observability. Traces, evals, prompts. |
 | [LangSmith](https://smith.langchain.com) | LangChain platform. Tracing, testing, evaluation. |
 | [model-watchdog](https://github.com/feralghost/model-watchdog) | Auto-rollback for AI agent config changes. Monitors health endpoint, reverts config + restarts service on failures. Zero deps. |
