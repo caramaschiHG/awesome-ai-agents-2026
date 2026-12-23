@@ -322,6 +322,7 @@
 | [Assembled](https://assembled.com) | Workforce-aware handoffs. End-to-end resolution. | Enterprise |
 | [Freshdesk Freddy AI](https://freshworks.com) | Auto-triage, smart routing, predictive analytics. | From $15/agent |
 | [Dixa (Mim)](https://dixa.com) | Conversational CRM. AI routing and prioritization. | Enterprise |
+| [HelpWell](https://helpwell.ai) | Answers support questions from your docs with citations. Open source (AGPL-3.0) self-hosted edition and a cloud version. | Free self-hosted / Cloud from $49/mo |
 
 ### AI-Powered CRMs
 
