@@ -579,6 +579,7 @@
 ## 📚 Learning Resources
 
 ### Courses and Tutorials
+- **[A1 Lane MCP](https://a1lane.ai/mcp)** - Official hosted remote MCP server (`https://a1lane.ai/mcp/v1`, Streamable HTTP + OAuth 2.1) and 7 installable Agent Skills for scheduling and publishing across 12 social platforms, plus 6 community connectors, with post-publish delivery receipts ([GitHub](https://github.com/a1lane/a1lane-mcp), [docs](https://docs.a1lane.ai/mcp/overview)).
 - [DeepLearning.AI Agent Courses](https://www.deeplearning.ai/) - Free courses with LangChain, CrewAI, AutoGen
 - [HuggingFace Agents Course](https://huggingface.co/learn/agents-course) - Open-source agent dev course
 - [LangGraph Academy](https://academy.langchain.com/) - Official LangGraph path
