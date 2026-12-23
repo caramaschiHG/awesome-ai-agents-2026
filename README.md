@@ -226,6 +226,7 @@
 | [Rasa](https://github.com/RasaHQ/rasa) | OSS conversational AI. Self-hosted. NLU training. |
 | [Pipecat](https://github.com/pipecat-ai/pipecat) | OSS voice and multimodal conversational AI. |
 | [Vocode](https://github.com/vocodedev/vocode-python) | OSS voice-based LLM agents. |
+| [SkyPilot](https://github.com/omarourrami0-droid/skypilot-android) | Talk to your Android phone and it does the tapping, in your real apps. Finishes the task, checks the result, then stops. Works with a free Gemini key, OpenAI, Claude, OpenRouter, or Ollama on your own computer. Includes an MCP server for Claude Code and Cursor. MIT. |
 
 ---
 
