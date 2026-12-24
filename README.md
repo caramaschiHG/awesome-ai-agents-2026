@@ -178,6 +178,7 @@
 | [Claude in Chrome](https://claude.ai) | Anthropic browsing agent. Beta. | Claude sub |
 | [Google Project Mariner](https://deepmind.google/technologies/project-mariner/) | Gemini browser agent. Multi-tasking. | Waitlist |
 | [OpenAI Atlas](https://atlas.openai.com) | AI browser with Agent Mode. | ChatGPT sub |
+| [Cue by Sophon](https://heycue.io) | Ambient desktop AI assistant for macOS and Windows with local meeting transcription, on-screen context, and workflow memory. | Free / Paid |
 | [Dia Browser](https://diabrowser.com) | AI-native browser (Atlassian/Browser Company). | Beta |
 | [Fellou](https://fellou.ai) | Transparent. Visual workflow editing. Agentic memory. | Beta |
 | [Genspark](https://genspark.ai) | 169+ on-device models. No internet required. | Free / Paid |
