@@ -182,6 +182,7 @@
 | [Fellou](https://fellou.ai) | Transparent. Visual workflow editing. Agentic memory. | Beta |
 | [Genspark](https://genspark.ai) | 169+ on-device models. No internet required. | Free / Paid |
 | [Grok Computer](https://x.ai) | ⭐ **Upcoming** xAI desktop agent. Mouse control, app automation. | TBA |
+| [barohae](https://github.com/lsszz2100/barohae) | Open-source (MIT) Windows desktop widget that clicks, types and fills forms by voice or chat, using your own Claude, GPT or Gemini account. | Free / MIT |
 
 ### Developer Infrastructure
 
