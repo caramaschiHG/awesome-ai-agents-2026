@@ -579,6 +579,7 @@
 ## 📚 Learning Resources
 
 ### Courses and Tutorials
+- [AI Agents - Complete - Reference](https://github.com/dreamscape-studio/ai-agents-complete-reference) - Unofficial MIT reference for personal AI agents: complete references for Muse plus 31 agents (310+ files each), 4,216 skills, prompts, templates, scripts and a searchable catalog of 18,325 items. Free.
 - [DeepLearning.AI Agent Courses](https://www.deeplearning.ai/) - Free courses with LangChain, CrewAI, AutoGen
 - [HuggingFace Agents Course](https://huggingface.co/learn/agents-course) - Open-source agent dev course
 - [LangGraph Academy](https://academy.langchain.com/) - Official LangGraph path
