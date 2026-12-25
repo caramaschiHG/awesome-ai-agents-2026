@@ -518,6 +518,7 @@
 
 | Tool | Description |
 |------|-------------|
+| [AgentVault](https://github.com/ofraMesseJ/AgentVault) | Open-source (MIT) hardened Python AI agent runtime with policy-enforced tool boundaries, SQLite WAL spend limits, and kill-switch containment. |
 | [Guardrails AI](https://github.com/guardrails-ai/guardrails) | Structural, type, quality guarantees for LLM outputs. |
 | [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) | NVIDIA. Programmable conversation guardrails. |
 | [LLM Guard](https://github.com/protectai/llm-guard) | Security toolkit. Input/output scanning. |
