@@ -470,6 +470,7 @@
 
 | Tool | Description |
 |------|-------------|
+| [agent-preflight](https://github.com/kestrelq6nb/agent-preflight) | Zero-dependency fail-loud preflight for coding-agent file tasks: verifies existence, UTF-8, Python/JSON/JSONL/TOML/YAML syntax, Markdown link and heading anchors, `--staged`, `--stdin -z`, SARIF and Markdown reports. |
 | [Entroly](https://github.com/juyterman1000/entroly) | Context engineering engine. 100% codebase visibility with 78% fewer tokens. Knapsack-optimal selection, SimHash dedup, RL from response quality. Rust engine, <10ms. MCP + HTTP proxy. |
 
 ### Tracing and Monitoring
