@@ -261,6 +261,7 @@
 | [Wan 2.1](https://github.com/Wan-Video/Wan2.1) | Best free OSS video gen. Self-hostable. No limits. | Free (OSS) |
 | [HunyuanVideo](https://github.com/Tencent/HunyuanVideo) | Tencent OSS. Consumer GPU. Multi-style. | Free (OSS) |
 | [LTX Video](https://github.com/Lightricks/LTX-Video) | OSS. Licensed data. Clear commercial terms. | Free (OSS) |
+| [aivd.ai](https://aivd.ai/) | Multi-model AI video & image studio (Seedance 2.6, Veo 3.1, Kling 4.5, Wan) + free cost calculator & live per-second pricing CSV. | Pay-per-clip from $4.90 (no sub) |
 
 ### Music and Audio
 
