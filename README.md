@@ -266,6 +266,7 @@
 
 | Tool | Description | Pricing |
 |------|-------------|---------|
+| [Bump.fm Artist Audio & Rig Tools MCP](https://tools.bump.fm/mcp) | 36 free browser-local and Streamable HTTP MCP tools for audio mastering, LUFS, cover art, stem prep, royalty CSV audit, mix QC, DJ/stage, and guitar rig physics, plus 8 modular Agent Skills. | Free (MIT) |
 | [Suno](https://suno.ai) | Text-to-song. Full tracks with vocals. Viral hit maker. | Free / $8+/mo |
 | [Udio](https://udio.com) | High-fidelity music gen. Fine control. | Free / $10+/mo |
 | [ElevenLabs Music](https://elevenlabs.io) | Vocals, instrumentals. Sectional editing. Stem separation. | Plan included |
