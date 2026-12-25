@@ -289,6 +289,7 @@
 | Agent | Description | Pricing |
 |-------|-------------|---------|
 | [n8n](https://github.com/n8n-io/n8n) | OSS workflow automation with AI agent nodes. Visual + code. | Free / Cloud |
+| [QuickRouter for n8n](https://github.com/YunSongMax/n8n-nodes-quickrouter) ![Stars](https://img.shields.io/github/stars/YunSongMax/n8n-nodes-quickrouter) | List models and run chat completions with an optional single fallback on HTTP 429 or 503. | MIT node / Metered API |
 | [Zapier AI](https://zapier.com/ai) | 7000+ apps. Natural language workflows. | From $19.99/mo |
 | [Make](https://make.com) | Visual workflow platform. AI capabilities. | Free / Paid |
 | [Activepieces](https://github.com/activepieces/activepieces) | OSS Zapier alternative with AI. | Free (OSS) |
