@@ -461,6 +461,7 @@
 | Tool | Description |
 |------|-------------|
 | [Agentify](https://github.com/koriyoshi2041/agentify) | CLI to transform OpenAPI specs into 9 agent formats (MCP, AGENTS.md, Claude tools, etc.). `npx agentify-cli`. |
+| [NoctHost MCP](https://nocthost.com/docs/mcp) | Hosted Streamable HTTP MCP server (`com.nocthost/mcp`) for AI assistants to query pricing, quote costs, and deploy or manage hourly-billed cloud VPS, bare metal, and NVIDIA GPU servers across Hetzner, Vultr, DigitalOcean, Linode, OVHcloud, and Cherry Servers with scoped API keys. |
 
 ---
 
