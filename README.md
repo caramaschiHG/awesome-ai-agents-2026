@@ -461,6 +461,7 @@
 | Tool | Description |
 |------|-------------|
 | [Agentify](https://github.com/koriyoshi2041/agentify) | CLI to transform OpenAPI specs into 9 agent formats (MCP, AGENTS.md, Claude tools, etc.). `npx agentify-cli`. |
+| [MCP Security Auditor](https://github.com/kentsmallt/apify-mcp-security-auditor) | MIT static auditor for MCP configuration files. Flags hardcoded secrets, unpinned npx and uvx installs, and tool-poisoning patterns. |
 
 ---
 
