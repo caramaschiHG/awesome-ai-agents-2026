@@ -206,6 +206,7 @@
 
 | Platform | Description | Pricing |
 |----------|-------------|---------|
+| [AetherComputee](https://aethercomputee.com) | Free OpenAI & Anthropic-compatible AI API gateway (5M free tokens/day, 50M/month, no CC) — `deepseek-v4.1-flash`, `glm-5.3-flash`, `mimo-2.6-flash`, `gpt-6-luna`, `claude-fable-5.2` (20 req/day) |
 | [ElevenLabs](https://elevenlabs.io) | Industry benchmark. Conv AI 2.0. RAG, multimodal, batch calling. 75ms. HIPAA. $11B. | Free / $5+/mo |
 | [Vapi](https://vapi.ai) | Developer-first. Low-latency, model-agnostic. | Usage-based |
 | [Bland AI](https://bland.ai) | Outbound call automation. CRM integration. SOC2/HIPAA. | Usage-based |
