@@ -106,6 +106,7 @@
 |-------|-------------|---------|
 | [Bolt.new](https://bolt.new) | Prompt to full-stack web app in browser. | Free / Paid |
 | [Lovable](https://lovable.dev) | Describe then build then deploy from chat. | Free / $20/mo |
+| [OpenOntologyAgent](https://github.com/OntoForgeLab/OpenOntologyAgent) | Builds offline web apps from a prompt and a domain model. Checks the results in a browser. | Free (OSS, bring your own model) |
 | [v0 (Vercel)](https://v0.dev) | Prompt to React/Tailwind components. | Free / Pro |
 | [Replit Agent](https://replit.com) | Full-stack from prompt. Auto-deploys. | Free / $25/mo |
 | [PlayCode Agent](https://playcode.io) | Browser-based. English to websites. | $9.99/mo |
