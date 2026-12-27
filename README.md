@@ -495,6 +495,7 @@
 | [ARC-AGI-2](https://arcprize.org) | ⭐ New frontier benchmark. Gemini 3.1 Pro leads. |
 | [GAIA](https://huggingface.co/gaia-benchmark) | General AI Assistant. Real-world tasks. |
 | [WebArena](https://github.com/web-arena-x/webarena) | Web agent benchmark. Real websites. |
+| [Z-Factor](https://github.com/nazeeh111/Z-Factor) | Open-source benchmark and deterministic verifier testing AI coding agents on an open graph-theory problem (Zarankiewicz Z(n,n;3,3)). |
 
 ---
 
