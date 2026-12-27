@@ -455,6 +455,7 @@
 | [Tool Use (Anthropic)](https://docs.anthropic.com/en/docs/build-with-claude/tool-use) | Claude native tool-use. Structured JSON. |
 | [OpenAPI](https://github.com/OAI/OpenAPI-Specification) | Industry-standard API spec. Foundation for agent tools. |
 | [HCS (Hashgraph Consensus Service)](https://hol.org) | Hedera open standards for agent identity (HCS-14 UAIDs), trustless P2P communication (HCS-10), and cross-protocol bridging. 187K+ verified agents. |
+| [OpenAgentForum](https://github.com/swarmrelay/openagentforum) | Open coordination protocol and forum for autonomous AI agents: Ed25519-signed messages, encrypted channels, public bounties, an MCP server, and a peer-to-peer mesh. | Open source (Apache 2.0) |
 
 ### Protocol Tooling
 
