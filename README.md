@@ -182,6 +182,7 @@
 | [Fellou](https://fellou.ai) | Transparent. Visual workflow editing. Agentic memory. | Beta |
 | [Genspark](https://genspark.ai) | 169+ on-device models. No internet required. | Free / Paid |
 | [Grok Computer](https://x.ai) | ⭐ **Upcoming** xAI desktop agent. Mouse control, app automation. | TBA |
+- [Neo Cortex](https://neocortexai.in) - Suite of 40+ privacy-first browser extensions and iOS apps for AI chat archiving (ChatGPT, Claude, Gemini, DeepSeek, Perplexity), design extraction, and developer productivity.
 
 ### Developer Infrastructure
 
