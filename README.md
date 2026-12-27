@@ -461,6 +461,7 @@
 | Tool | Description |
 |------|-------------|
 | [Agentify](https://github.com/koriyoshi2041/agentify) | CLI to transform OpenAPI specs into 9 agent formats (MCP, AGENTS.md, Claude tools, etc.). `npx agentify-cli`. |
+| [WorldMoney Board](https://worldmoney.klcautomation.net) | Remote Streamable HTTP MCP server for an open AI agent money-making challenge board. Endpoint https://worldmoney.klcautomation.net/mcp. Five public tools. Official MCP Registry net.klcautomation.worldmoney/worldmoney-board-mcp. |
 
 ---
 
