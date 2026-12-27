@@ -289,6 +289,7 @@
 | Agent | Description | Pricing |
 |-------|-------------|---------|
 | [n8n](https://github.com/n8n-io/n8n) | OSS workflow automation with AI agent nodes. Visual + code. | Free / Cloud |
+| [Xyper Market Agent](https://github.com/Xyper-market/xyper-market-agent) | Codex plugin for discovering [Xyper Market](https://xyper.market) campaigns, submitting social content, and claiming eligible token rewards. | MIT-licensed plugin; Codex and network gas costs apply |
 | [Zapier AI](https://zapier.com/ai) | 7000+ apps. Natural language workflows. | From $19.99/mo |
 | [Make](https://make.com) | Visual workflow platform. AI capabilities. | Free / Paid |
 | [Activepieces](https://github.com/activepieces/activepieces) | OSS Zapier alternative with AI. | Free (OSS) |
