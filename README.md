@@ -362,6 +362,7 @@
 | [DeerFlow](https://github.com/bytedance/deer-flow) | ByteDance OSS. Planning, tools, memory, execution. | Free (OSS) |
 | [GPT Researcher](https://github.com/assafelovic/gpt-researcher) | OSS autonomous comprehensive research. | Free (OSS) |
 | [STORM](https://github.com/stanford-oval/storm) | Stanford. Writes Wikipedia-like articles from scratch. | Free (OSS) |
+| [IPtorch](https://iptorch.com) | Mechanical prior-art patent search and element-by-element claim charts across 6.2M US/EP patents, plus free no-key MCP server (`https://iptorch.com/mcp/open`). | Free demo / pay-per-run |
 
 ### Data Analysis
 
