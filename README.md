@@ -461,6 +461,7 @@
 | Tool | Description |
 |------|-------------|
 | [Agentify](https://github.com/koriyoshi2041/agentify) | CLI to transform OpenAPI specs into 9 agent formats (MCP, AGENTS.md, Claude tools, etc.). `npx agentify-cli`. |
+| [RunAIAPI MCP](https://github.com/xiaosanpao/runaiapi-mcp) | MIT-licensed stdio & hosted Streamable HTTP MCP server (`https://runaiapi.com/api/mcp`) + unified OpenAI/Anthropic API gateway for 47 LLM, image, video, and TTS models with keyless model discovery and per-second video cost estimation. |
 
 ---
 
