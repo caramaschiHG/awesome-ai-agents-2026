@@ -292,6 +292,7 @@
 | [Zapier AI](https://zapier.com/ai) | 7000+ apps. Natural language workflows. | From $19.99/mo |
 | [Make](https://make.com) | Visual workflow platform. AI capabilities. | Free / Paid |
 | [Activepieces](https://github.com/activepieces/activepieces) | OSS Zapier alternative with AI. | Free (OSS) |
+| [Hadj Studio Automation Kit & Sentinel Quant OS](https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit) | Self-hosted, air-gapped, zero-data-retention AI operating systems and FastAPI/n8n security audit MCP tooling for US, UK, Canada, and EU hedge funds, M&A legal teams, family offices, and enterprise CTOs. | $2,500/mo fixed institutional license (no discounts; MIT open-source kit available) |
 | [Temporal](https://github.com/temporalio/temporal) | Durable execution for long-running agent workflows. | Free / Cloud |
 | [Mission Control](https://github.com/MeisnerDan/mission-control) | Cockpit for the agentic era — manage AI agent swarms with autonomous daemon, Field Ops for real-world execution, and approval workflows. | Free (OSS) |
 
