@@ -197,6 +197,7 @@
 | [Plasmate](https://github.com/plasmate-labs/plasmate) | Headless browser compiling HTML to structured JSON (SOM). 17.5x compression, 13 MCP tools. First browser tool on MCP Registry. Rust, Apache-2.0. |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | MCP server for Playwright + AI agents. |
 | [onUI](https://github.com/onllm-dev/onUI) | OSS browser extension and MCP server for annotation-first UI pair programming with AI agents. Chrome, Edge, Firefox. Privacy-first, local only. |
+| [Ours](https://github.com/oursmemeg-dev/ours-mcp) | Non-custodial perpetual DEX MCP server (48 tools) and [Agent Skills](https://github.com/oursmemeg-dev/oursmeme-agent-skills) on BNB Smart Chain Mainnet (chainId 56, `https://api.ours.meme/api/mcp`) and Testnet Sandbox (chainId 97, `https://devapi.ours.meme/api/mcp`), supporting OLP/OLV liquidity and unsigned calldata. |
 
 ---
 
