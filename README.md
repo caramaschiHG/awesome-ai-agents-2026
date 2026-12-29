@@ -226,7 +226,7 @@
 | [Rasa](https://github.com/RasaHQ/rasa) | OSS conversational AI. Self-hosted. NLU training. |
 | [Pipecat](https://github.com/pipecat-ai/pipecat) | OSS voice and multimodal conversational AI. |
 | [Vocode](https://github.com/vocodedev/vocode-python) | OSS voice-based LLM agents. |
-
+| [voice-pipes](https://github.com/myned-ai/voice-pipes) | Modular real-time conversational voice AI runtime in safe Rust (`#![forbid(unsafe_code)]`) with WebSocket streaming, instant barge-in, 20+ local/cloud plugins, and per-turn Gantt observability. (BUSL-1.1) |
 ---
 
 ## 🎨 Creative AI
