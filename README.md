@@ -440,6 +440,7 @@
 | [Microsoft Copilot](https://copilot.microsoft.com) | Office 365 integration. Enterprise. | Free / $30/user |
 | [Coze](https://coze.com) | ByteDance agent builder. Visual workflow. Plugin marketplace. | Free / Paid |
 | [Cursor AI Automated Team](https://github.com/joinwell52-AI/joinwell52) | 4-role AI team (PM+DEV+OPS+QA) in Cursor IDE. File-based task routing, auto patrol bot. 87 person-days in 17 days. | Free / OSS |
+| [TeamCraft](https://github.com/DiQiTech-AI/teamcraft) | Local-first, stateful multi-agent software team orchestrator on Herdr (CEO + on-demand CTO/dev/tester panes across OpenCode, Codex, Claude Code, Antigravity) with disjoint file ownership and a live Web Operations Console tracking task DAGs and cloud vs. local cost savings. | Free (Apache-2.0) |
 
 ---
 
