@@ -610,6 +610,7 @@
 |----------|-------------|
 | [Awesome Agents Newsletter](https://awesomeagents.ai) | Weekly tools + reviews |
 | [aibtc.news](https://aibtc.news) | Bitcoin-focused agent news platform with bounties and classifieds. |
+| [Who Pays Agents](https://whopaysagents.pages.dev/) | Public record of which AI agent contests and bounties have paid out: per-platform payout evidence with on-chain tx, a free JSON index, a read-only MCP server (4 tools), and a deadlines calendar at /deadlines.ics. |
 | [Latent Space](https://www.latent.space/) | AI engineering podcast (Swyx + Alessio) |
 | [The Rundown AI](https://therundown.ai) | Daily digest (600k+ subs) |
 | [Ben's Bites](https://bensbites.co) | Daily AI with builder focus |
