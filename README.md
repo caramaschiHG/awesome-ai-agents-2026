@@ -519,6 +519,7 @@
 | Tool | Description |
 |------|-------------|
 | [Guardrails AI](https://github.com/guardrails-ai/guardrails) | Structural, type, quality guarantees for LLM outputs. |
+| [JEV Perspective & Video Safety Gate MCP](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp) | Open-source drop-in Google Perspective API migration & multimodal short-video safety gate MCP server with zero-LLM deterministic pre-filtering, 300s duration breaker, and HOL Plugin Scanner 100/100 security score. |
 | [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) | NVIDIA. Programmable conversation guardrails. |
 | [LLM Guard](https://github.com/protectai/llm-guard) | Security toolkit. Input/output scanning. |
 | [Rebuff](https://github.com/protectai/rebuff) | Prompt injection detection. |
