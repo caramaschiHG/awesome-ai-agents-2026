@@ -390,6 +390,7 @@
 | [Milvus](https://github.com/milvus-io/milvus) | Cloud-native vector DB. Billion-scale. |
 | [Pinecone](https://pinecone.io) | Managed vector DB. Serverless. Low-latency. |
 | [iGPT](https://igpt.ai) | Email Intelligence API. Converts email threads into reasoning-ready JSON for agents. |
+| [TranscriptFeed](https://transcriptfeed.com) | YouTube transcript and RAG chunking API with sync 100-video batches, opt-in Whisper STT, 0-credit RSS lookups, Dify Marketplace plugin, and official hosted MCP server. |
 
 ---
 
