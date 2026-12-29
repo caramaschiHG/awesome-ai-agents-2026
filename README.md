@@ -57,6 +57,7 @@
 
 | Agent | Description | Pricing |
 |-------|-------------|---------|
+| [BeastCode](https://beastcoder.pro) | Native macOS (SwiftUI) and Windows desktop coding agent powered by 7 uncensored and refusal-abliterated frontier models (up to 1M context), with local file/shell tools, SHA-256 checkpoints, and sandboxed localhost preview. | Free / $19/mo |
 | [Cursor](https://cursor.com) | VS Code fork. Composer mode for multi-file edits. Claude Sonnet 5, GPT-5, Gemini 3.1. $29.3B valuation. | Free / $20/mo |
 | [GitHub Copilot](https://github.com/features/copilot) | Agent Mode in VS Code. Copilot Workspace issue-to-PR. Multi-model (Claude, GPT-5.4, Gemini 3.1). | $10/mo / $39/mo Pro+ |
 | [Windsurf (Codeium)](https://windsurf.com) | Cascade agentic mode. Project-level memory. 5 parallel agents. | Free / $15/mo |
