@@ -187,6 +187,7 @@
 
 | Tool | Description |
 |------|-------------|
+| [AstraDesk](https://github.com/Moresyl/AstraDesk) | Local MCP server for inspecting and controlling Windows apps in a separate desktop session. Free, MIT. ![Stars](https://img.shields.io/github/stars/Moresyl/AstraDesk) |
 | [Browser Use](https://github.com/browser-use/browser-use) | OSS browser agent library. Used by Manus. |
 | [Skyvern](https://github.com/Skyvern-AI/skyvern) | Vision-driven. GPT-4V navigation without coded selectors. |
 | [Agent S2 (Simular)](https://github.com/simular-ai/Agent-S) | OSS GUI automation framework. |
