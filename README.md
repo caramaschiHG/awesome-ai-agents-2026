@@ -277,6 +277,7 @@
 | Tool | Description | Pricing |
 |------|-------------|---------|
 | [Meshy](https://meshy.ai) | Text/image to 3D. Game assets, products. | Free / Paid |
+| [outprinted](https://github.com/outprinted/outprinted) | Local-first parametric CAD desktop app and MCP server for 3D printing: coding agents write editable Python (build123d) parts with live sliders, MuJoCo physics, linear-elastic FEA, and OrcaSlicer slicing. | Free / Open Source (AGPL-3.0) |
 | [Tripo AI](https://tripo3d.ai) | Fast 3D from text/images. Multi-format export. | Free / Paid |
 | [Vizcom](https://vizcom.ai) | Real-time AI rendering for industrial designers. | From $20/mo |
 
