@@ -461,6 +461,7 @@
 | Tool | Description |
 |------|-------------|
 | [Agentify](https://github.com/koriyoshi2041/agentify) | CLI to transform OpenAPI specs into 9 agent formats (MCP, AGENTS.md, Claude tools, etc.). `npx agentify-cli`. |
+| [Shuka Planet MCP](https://shukaplanet.com/mcp) | Free read-only remote MCP server (no API key) exposing AI subscription price comparison (ChatGPT Plus, Claude Pro, Gemini) to agents: `get_price`, `compare_prices`, `list_products`, each with source and price-check date. Pricing: free endpoint; operator's own Plus top-up ¥128/month (see disclosure). |
 
 ---
 
