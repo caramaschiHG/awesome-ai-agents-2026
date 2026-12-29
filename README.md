@@ -579,6 +579,7 @@
 ## 📚 Learning Resources
 
 ### Courses and Tutorials
+- [RankInPublic](https://rankinpublic.xyz) — Zero-auth REST API (`POST /api/agent/submit`) and Streamable HTTP MCP server (`https://rankinpublic.xyz/api/mcp`) enabling AI agents to submit SaaS/AI products and earn a permanent DR 55 dofollow backlink.
 - [DeepLearning.AI Agent Courses](https://www.deeplearning.ai/) - Free courses with LangChain, CrewAI, AutoGen
 - [HuggingFace Agents Course](https://huggingface.co/learn/agents-course) - Open-source agent dev course
 - [LangGraph Academy](https://academy.langchain.com/) - Official LangGraph path
