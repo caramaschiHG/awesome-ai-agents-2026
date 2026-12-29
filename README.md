@@ -197,6 +197,7 @@
 | [Plasmate](https://github.com/plasmate-labs/plasmate) | Headless browser compiling HTML to structured JSON (SOM). 17.5x compression, 13 MCP tools. First browser tool on MCP Registry. Rust, Apache-2.0. |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | MCP server for Playwright + AI agents. |
 | [onUI](https://github.com/onllm-dev/onUI) | OSS browser extension and MCP server for annotation-first UI pair programming with AI agents. Chrome, Edge, Firefox. Privacy-first, local only. |
+| [ChronoVM](https://chronovm.com) | Hardware KVM microVM sandbox for parallel agent swarms: ~2 ms live RAM+disk forks (4-vCPU/8 GiB SMP), 50 ms 3-way Merkle merge, live zero-reboot scaling, $0/hr HITL freeze, and remote MCP server (`https://chronovm.com/mcp`, Official MCP Registry). Open-Proof AnTT verification + Python/TS SDKs. |
 
 ---
 
