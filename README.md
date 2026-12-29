@@ -99,6 +99,7 @@
 | [CodeRabbit](https://coderabbit.ai/) | AI PR reviewer. Inline suggestions, security. | Free OSS / $15/mo |
 | [Snyk Code](https://snyk.io/) | AI security scanner. Real-time vuln detection. | Free / Enterprise |
 | [PR-Agent](https://github.com/Codium-ai/pr-agent) | OSS AI PR reviewer. Auto-describe, review, improve. | Free (OSS) |
+| [ward](https://github.com/whereisdw/ward) | Read-only MIT Rust CLI and agent skill that audits local Claude Code and Codex session logs for files touched, shell commands, network calls, and redacted secret exposures. | Free (MIT) |
 
 ### App Builders (Prompt-to-App)
 
