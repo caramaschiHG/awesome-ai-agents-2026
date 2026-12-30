@@ -461,6 +461,7 @@
 | Tool | Description |
 |------|-------------|
 | [Agentify](https://github.com/koriyoshi2041/agentify) | CLI to transform OpenAPI specs into 9 agent formats (MCP, AGENTS.md, Claude tools, etc.). `npx agentify-cli`. |
+| [ChargebackDesk](https://thechargebackdesk.com/assistants/mcp) | Stripe chargeback and dispute workflow via remote Streamable HTTP + OAuth MCP (`https://app.thechargebackdesk.com/mcp`) and MIT plugin (`dheerajitbhu/chargebackdesk-plugin`): inspect disputes, gather evidence from your own records, and review responses before sending from the website. |
 
 ---
 
