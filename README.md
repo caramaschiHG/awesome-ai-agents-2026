@@ -294,6 +294,7 @@
 | [Activepieces](https://github.com/activepieces/activepieces) | OSS Zapier alternative with AI. | Free (OSS) |
 | [Temporal](https://github.com/temporalio/temporal) | Durable execution for long-running agent workflows. | Free / Cloud |
 | [Mission Control](https://github.com/MeisnerDan/mission-control) | Cockpit for the agentic era — manage AI agent swarms with autonomous daemon, Field Ops for real-world execution, and approval workflows. | Free (OSS) |
+| [WareRushAI](https://warerushai.com) | Agentic e-commerce operations hub with official OAuth 2.1 MCP server (`com.warerushai/warerushai`), unified returns/warranty/marketplace messaging, atomic refund approvals, and real-time stock sync. | Free / From €19/mo |
 
 ### No-Code Agent Builders
 
