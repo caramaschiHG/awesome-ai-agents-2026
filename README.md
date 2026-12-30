@@ -554,6 +554,7 @@
 | [Microsoft Security Copilot](https://microsoft.com/security/copilot) | Enterprise threat detection, incident response. |
 | [CrowdStrike Charlotte AI](https://crowdstrike.com) | AI security analyst. Threat hunting. |
 | [Prism Scanner](https://github.com/aidongise-cell/prism-scanner) | OSS security scanner for AI agent skills/plugins/MCP servers. Pre-install taint tracking, post-uninstall residue detection. |
+| [RemMap](https://github.com/remmapai/remmap) | OSS CLI and stdio MCP server for AI security and AI optimization across MCP servers, agents, skills, models, and gateways. Offline scans, SARIF 2.1.0 and OCSF 1.3.0. |
 
 ---
 
