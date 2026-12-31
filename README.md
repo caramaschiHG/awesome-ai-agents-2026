@@ -182,6 +182,7 @@
 | [Fellou](https://fellou.ai) | Transparent. Visual workflow editing. Agentic memory. | Beta |
 | [Genspark](https://genspark.ai) | 169+ on-device models. No internet required. | Free / Paid |
 | [Grok Computer](https://x.ai) | ⭐ **Upcoming** xAI desktop agent. Mouse control, app automation. | TBA |
+| [Spark](https://shivstore.vercel.app/spark) | GPLv3 AI agent workspace for Android, Windows, macOS & Linux with opt-in live screen-control (ADB/Shizuku), browser/desktop automation, MCP tools, and offline EN/HI voice control (Jarvis). [GitHub](https://github.com/shivamgupt-2010/spark) | Free |
 
 ### Developer Infrastructure
 
