@@ -436,6 +436,7 @@
 | [Gemini](https://gemini.google.com) | Deep Think, Gems, multi-modal. Gemini 3.1 Pro. 1M tokens. Google ecosystem. | Free / $19.99+/mo |
 | [Grok](https://x.ai) | Real-time X data. Grok 4.20. Multi-agent Society of Mind. Image gen. | X Premium+ |
 | [Meta AI](https://meta.ai) | Llama-powered. WhatsApp/Messenger. Manus acquisition. | Free |
+| [Seb AI](https://sebaioffical.lovable.app) | Free AI chat with no sign-up. Free models S1 Mini, S1, S1 Pro, S2, Coder and S3, premium S4 and S4.1, with tools and reasoning supported. All models trained by Seb AI Inc. Pushing the AI frontier. | Free / Premium |
 | [TeamHero](https://github.com/sagiyaacoby/TeamHero) | Open-source multi-agent orchestration with web dashboard, task lifecycle, knowledge base, and autopilot mode. Built on Claude Code. Runs locally. | Free (OSS) |
 | [Microsoft Copilot](https://copilot.microsoft.com) | Office 365 integration. Enterprise. | Free / $30/user |
 | [Coze](https://coze.com) | ByteDance agent builder. Visual workflow. Plugin marketplace. | Free / Paid |
@@ -670,3 +671,4 @@ Looking for: new tools (2025-2026), corrections, new categories, translations.
   <br><br>
   <sub>April 2026 · 340+ resources · Made with love by the community</sub>
 </div>
+| [Seb AI](https://sebaioffical.lovable.app) | Free AI chat with no sign-up. Free models S1 Mini, S1, S1 Pro, S2, Coder and S3, premium S4 and S4.1, with tools and reasoning supported. All models trained by Seb AI Inc. Pushing the 
