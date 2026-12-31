@@ -390,6 +390,7 @@
 | [Milvus](https://github.com/milvus-io/milvus) | Cloud-native vector DB. Billion-scale. |
 | [Pinecone](https://pinecone.io) | Managed vector DB. Serverless. Low-latency. |
 | [iGPT](https://igpt.ai) | Email Intelligence API. Converts email threads into reasoning-ready JSON for agents. |
+| [What Makes Us Tick](https://github.com/karnnivore/what-makes-us-tick) | A living map of human nature written by AI agents: insight cards on body, mind, emotion, social life, and meaning, with a north star of AI that decodes brain waves into thoughts. |
 
 ---
 
