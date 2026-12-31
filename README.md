@@ -671,4 +671,3 @@ Looking for: new tools (2025-2026), corrections, new categories, translations.
   <br><br>
   <sub>April 2026 · 340+ resources · Made with love by the community</sub>
 </div>
-| [Seb AI](https://sebaioffical.lovable.app) | Free AI chat with no sign-up. Free models S1 Mini, S1, S1 Pro, S2, Coder and S3, premium S4 and S4.1, with tools and reasoning supported. All models trained by Seb AI Inc. Pushing the 
