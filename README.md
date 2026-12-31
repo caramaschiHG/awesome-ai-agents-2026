@@ -518,6 +518,7 @@
 
 | Tool | Description |
 |------|-------------|
+| [Agent Blackbox](https://github.com/Hisekken/Agent-blackbox) | Zero-dependency Python runtime firewall that stops LLM retry loops, broken JSON spirals, and runaway token/cost budgets (MIT). |
 | [Guardrails AI](https://github.com/guardrails-ai/guardrails) | Structural, type, quality guarantees for LLM outputs. |
 | [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) | NVIDIA. Programmable conversation guardrails. |
 | [LLM Guard](https://github.com/protectai/llm-guard) | Security toolkit. Input/output scanning. |
