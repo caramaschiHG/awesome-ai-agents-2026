@@ -294,6 +294,7 @@
 | [Activepieces](https://github.com/activepieces/activepieces) | OSS Zapier alternative with AI. | Free (OSS) |
 | [Temporal](https://github.com/temporalio/temporal) | Durable execution for long-running agent workflows. | Free / Cloud |
 | [Mission Control](https://github.com/MeisnerDan/mission-control) | Cockpit for the agentic era — manage AI agent swarms with autonomous daemon, Field Ops for real-world execution, and approval workflows. | Free (OSS) |
+| [Night Shift Kit](https://github.com/lewislikun-ux/night-shift-kit) | Contract, nightly prompt, budget gate, watchdog and ledger for running an AI agent on a nightly schedule. Python stdlib only. | Free |
 
 ### No-Code Agent Builders
 
