@@ -336,7 +336,7 @@
 | [ServiceNow AI Agents](https://servicenow.com) | Orchestrator across IT, HR, CRM. | Enterprise |
 | [Creatio](https://creatio.com) | No-code. Pre-configured agents. | From $25/user |
 | [Salesmate](https://salesmate.io) | Call summarization, lead qualification. | From $23/user |
-| [CRMforAgents.ai](https://crmforagents.ai) | AI-native CRM built for AI agents with per-agent keys, permission controls, approval gates, audit logs, MCP server & REST API. | Free tier / Paid |
+| [CRMforAgents](https://crmforagents.ai) | AI-native CRM for AI agents and B2B teams, with a key and limits for each AI agent, approvals, undo, an MCP server and a REST API. Invite-only for now. | $9/user/mo |
 
 ### Sales and Outreach Agents
 
