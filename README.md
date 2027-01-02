@@ -247,6 +247,7 @@
 | [InkOS](https://github.com/Narcooo/inkos) | Autonomous novel-writing CLI agent. Agents collaborate to produce long-form fiction with continuity auditing, anti-AI-slop filtering, and style cloning. | Free / OSS |
 
 ### Video Generation
+| [GenPlenty](https://genplenty.com/) | Animate an uploaded or generated still with a motion prompt. A hosted MCP server lets agents estimate credits before starting a render. | Paid subscription |
 
 | Tool | Description | Pricing |
 |------|-------------|---------|
