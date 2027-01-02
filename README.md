@@ -471,6 +471,7 @@
 | Tool | Description |
 |------|-------------|
 | [Entroly](https://github.com/juyterman1000/entroly) | Context engineering engine. 100% codebase visibility with 78% fewer tokens. Knapsack-optimal selection, SimHash dedup, RL from response quality. Rust engine, <10ms. MCP + HTTP proxy. |
+| [kvfuse](https://github.com/Krimchanin/kvfuse) | Zero-dependency Go proxy that heals LLM KV-cache prefix busts, trips runaway loops, and serves a 50-language offline dashboard. |
 
 ### Tracing and Monitoring
 
