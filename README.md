@@ -461,6 +461,7 @@
 | Tool | Description |
 |------|-------------|
 | [Agentify](https://github.com/koriyoshi2041/agentify) | CLI to transform OpenAPI specs into 9 agent formats (MCP, AGENTS.md, Claude tools, etc.). `npx agentify-cli`. |
+| [Verpeak](https://verpeak.com) | AI search visibility & agent-readiness platform with Remote MCP (`https://verpeak.com/api/mcp`) and free no-signup diagnostics for 42 AI crawlers, `/llms.txt`, and `/pricing.md`. |
 
 ---
 
