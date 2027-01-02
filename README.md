@@ -197,6 +197,7 @@
 | [Plasmate](https://github.com/plasmate-labs/plasmate) | Headless browser compiling HTML to structured JSON (SOM). 17.5x compression, 13 MCP tools. First browser tool on MCP Registry. Rust, Apache-2.0. |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | MCP server for Playwright + AI agents. |
 | [onUI](https://github.com/onllm-dev/onUI) | OSS browser extension and MCP server for annotation-first UI pair programming with AI agents. Chrome, Edge, Firefox. Privacy-first, local only. |
+| [Sumlator MCP](https://github.com/sumlator/sumlator-mcp) | Zero-auth Streamable HTTP MCP server (`https://sumlator.com/mcp`, 28 tools) and OpenAPI 3.1 API for 19.5M+ multi-source website rankings, 9.0M+ deep-crawled web stacks (50,000+ tracked technologies), live DNS/TLS/header/AI-readiness audits, and 48 CC BY 4.0 datasets (Zenodo DOI 10.5281/zenodo.25889301). Free (MIT). |
 
 ---
 
